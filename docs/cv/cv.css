@@ -4,12 +4,15 @@
 @font-face { font-family: "CMU Serif"; src: url(fonts/cmu-serif-700-roman.woff2) format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "CMU Serif"; src: url(fonts/cmu-serif-700-italic.woff2) format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
 
+@font-face { font-family: "Instrument Sans"; src: url(../fonts/instrument-sans-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url(../fonts/instrument-sans-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+
 :root {
-  --ui: ui-sans-serif, -apple-system, "Segoe UI", Inter, Roboto, Arial, sans-serif;
+  --ui: "Instrument Sans", ui-sans-serif, -apple-system, "Segoe UI", Inter, Roboto, Arial, sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  --desk: #e9eaec;
+  --desk: #f0eee8;
   --ink: #111;
-  --accent: #0a8f6c;
+  --accent: #d9480f;
   --line: #d6d9dd;
   --pt: calc(96px / 72);         /* 1pt in CSS px */
 }
@@ -25,17 +28,17 @@ a { color: inherit; }
   gap: 12px; padding: 12px max(16px, calc((100vw - 900px) / 2));
   background: color-mix(in srgb, var(--desk) 80%, transparent); backdrop-filter: blur(10px);
 }
-.back { font-family: var(--mono); font-size: .85rem; text-decoration: none; color: #555; }
+.back { font-family: var(--ui); font-size: .9rem; text-decoration: none; color: #1b1b19; font-weight: 500; }
 .back:hover { color: var(--accent); }
 .actions, .edit-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 .btn {
-  display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 7px;
-  border: 1px solid #c9cdd2; background: #fff; color: #222; font: 500 .85rem var(--ui);
+  display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 8px;
+  border: 1px solid #dcd8ce; background: #fff; color: #222; font: 500 .85rem var(--ui);
   text-decoration: none; cursor: pointer; transition: transform .2s, background .2s, border-color .2s, color .2s;
 }
 .btn svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .btn:hover { transform: translateY(-1px); border-color: #999; }
-.btn.primary { background: #111; color: #fff; border-color: #111; }
+.btn.primary { background: #23211d; color: #fbfaf6; border-color: #23211d; }
 .btn.primary:hover { background: var(--accent); border-color: var(--accent); }
 .btn.ghost { background: transparent; border-color: transparent; color: #666; }
 .btn.ghost:hover { color: #111; border-color: #c9cdd2; }
