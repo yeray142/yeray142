@@ -5,7 +5,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2512.12683-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2512.12683)
 [![CVC](https://img.shields.io/badge/CVC-QML%20group-555?style=flat-square)](https://qml.cvc.uab.es/yeray-cordero/)
 
-> Computer Vision engineer and Quantum Machine Learning researcher based in Odense, Denmark · IT Student Assistant at **SDU Robotics** (lab automation) · MSc student in Quantum Computing at SDU · Incoming member of the **DDSA Young Academy Panel** (2027).
+> Computer Vision engineer and Quantum Machine Learning researcher based in Odense, Denmark · IT Student Assistant at **SDU Robotics** (multi-agent LLM systems for lab automation) · MSc student in Quantum Computing at SDU · Incoming member of the **DDSA Young Academy Panel** (2027).
 
 ## About me
 
@@ -15,9 +15,14 @@ I'm a passionate learner and practitioner in the fields of **Machine Learning**,
 
 | Position | Organization | Dates | Highlights |
 |---|---|---|---|
-| **IT Student Assistant** | SDU Robotics, Odense | 02/2026 – Present | RESTful backend for laboratory slide-processing automation (FastAPI, SQLAlchemy, PostgreSQL); state machines for robotic workflow enforcement, QR-based sample tracking, role-based access control; Alembic migrations |
+| **IT Student Assistant** | SDU Robotics, Odense | 02/2026 – Present | Laboratory automation — two projects, below |
 | IT Student Assistant | QPurpose, Odense | 11/2025 – 01/2026 | 3D-CNN models for molecular docking; DL and QML benchmarking |
 | IT Student Intern | NTT DATA Europe & Latam, Barcelona | 09/2023 – 06/2024 | Spring microservice; AI document-processing support; dashboard for AI-powered bank document analysis |
+
+#### 🤖 SDU Robotics projects
+
+- **Multi-agent LLM system for autonomous lab automation** (09/2026 – Present) — turns natural-language lab protocols (including Danish input) into robot execution. *Agent 1*, a LoRA-fine-tuned Danish foundation model (DFM-Mimir), compiles protocols into a validated action schema and is being extended to emit behaviour trees with retries and fallbacks. *Agent 2* maps actions to robot skills through a Model Context Protocol (MCP) server and runs them in NVIDIA Isaac Sim on a digital twin of a Dobot MG400 arm (pick-and-place, physics-tuned grasping, web interface for launching runs); it proposes fixes for failed steps, and off-plan actions require operator approval. A deep-learning vision module detects and localises labware (well plates, vials) for the real robot.
+- **Backend for laboratory slide-processing automation** (02/2026 – 09/2026) — RESTful backend with FastAPI, SQLAlchemy and PostgreSQL; state machines for robotic workflow enforcement, QR-based sample tracking, role-based access control; Alembic migrations for a multi-stage slide-handling pipeline.
 
 ### 🔬 Research
 
@@ -30,7 +35,7 @@ From 2024 to 2026 I was part of the **Quantum Machine Learning group** at the **
 
 ### 🤝 Community
 
-- **DDSA Young Academy Panel** (Danish Data Science Academy) — member from January 2027.
+- **DDSA Young Academy Panel** (Danish Data Science Academy) — appointed member from January 2027.
 
 ### 📄 Publications
 
@@ -124,7 +129,7 @@ Hack_FGC is an application developed to address the challenge presented by Ferro
 | Languages | ![Python](https://img.shields.io/badge/PyThon-3670A0.svg?style=for-the-badge&logo=Python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)  ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) |
 | Quantum Computing | ![Qiskit](https://img.shields.io/badge/Qiskit-%236929C4.svg?style=for-the-badge&logo=Qiskit&logoColor=white) ![PennyLane](https://img.shields.io/badge/PennyLane-%23000000.svg?style=for-the-badge&logoColor=white)                                                                                       |
 | ML/DL             | ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) |
-| Frameworks/Libraries | ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white) |
+| Frameworks/Libraries | ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NVIDIA Isaac Sim](https://img.shields.io/badge/Isaac%20Sim-76B900?style=for-the-badge&logo=nvidia&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white) |
 | IDEs/Platforms | ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white) ![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Notepad++](https://img.shields.io/badge/Notepad++-90E59A.svg?style=for-the-badge&logo=notepad%2b%2b&logoColor=black) |
 | Databases | ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) |
 | Design | ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) |

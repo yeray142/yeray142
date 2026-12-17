@@ -29,6 +29,7 @@
     <nav aria-label="Sections">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
+      <a href="#community">Community</a>
       <a href="#research">Research</a>
       <a href="#education">Education</a>
       <a href="#projects">Projects</a>
@@ -53,7 +54,7 @@
           <span class="rotator mono" aria-live="polite"><span id="rotate">Quantum Machine Learning</span><span class="caret">▍</span></span>
         </p>
         <p class="sub reveal">
-          I build software for robotic lab automation at SDU Robotics, and research hybrid
+          I build multi-agent LLM systems for robotic lab automation at SDU Robotics, and research hybrid
           classical–quantum models for vision — from sketch recognition to quantum neural radiance fields.
         </p>
         <div class="cta reveal">
@@ -82,9 +83,9 @@
             Quantum Computing at the <strong>University of Southern Denmark (SDU)</strong>.
           </p>
           <p>
-            Today I work as an IT Student Assistant at <strong>SDU Robotics</strong>, where I design and build the backend
-            of a <strong>laboratory slide-processing automation</strong> system: robotic workflow state machines, QR-based
-            sample tracking and role-based access, on FastAPI and PostgreSQL.
+            Today I work as an IT Student Assistant at <strong>SDU Robotics</strong> on laboratory automation. I build a
+            <strong>multi-agent LLM system</strong> that turns natural-language lab protocols into robot execution in a
+            digital twin, after building the backend of a <strong>slide-processing automation</strong> pipeline.
           </p>
           <p>
             Before that I spent two years in the Quantum Machine Learning group of the
@@ -100,7 +101,7 @@
             <div><dt>study</dt><dd>MSc Quantum Computing @ SDU</dd></div>
             <div><dt>next</dt><dd>DDSA Young Academy Panel '27</dd></div>
             <div><dt>focus</dt><dd>QML · CV · Lab Automation</dd></div>
-            <div><dt>stack</dt><dd>PyTorch · Qiskit · FastAPI</dd></div>
+            <div><dt>stack</dt><dd>PyTorch · Qiskit · Isaac Sim</dd></div>
           </dl>
         </aside>
       </div>
@@ -110,7 +111,8 @@
         <li>Deep Learning</li>
         <li>3D Vision &amp; NeRFs</li>
         <li>Hybrid Classical–Quantum Architectures</li>
-        <li>Backend Systems</li>
+        <li>LLM Agents</li>
+        <li>Robotics &amp; Digital Twins</li>
         <li>Data Science</li>
       </ul>
     </section>
@@ -122,44 +124,87 @@
       </div>
 
       <article class="feature reveal">
-        <div class="feature-head">
-          <div>
-            <p class="eyebrow mono"><span class="dot"></span>Current · Feb 2026 — Present</p>
-            <h3>IT Student Assistant · Lab Automation</h3>
-            <p class="org">SDU Robotics · University of Southern Denmark · Odense (hybrid, part-time)</p>
-          </div>
+        <div class="feature-org">
+          <p class="eyebrow mono"><span class="dot"></span>Current · Feb 2026 — Present</p>
+          <h3>IT Student Assistant</h3>
+          <p class="org">SDU Robotics · University of Southern Denmark · Odense (hybrid, part-time)</p>
         </div>
-        <p class="feature-lead">
-          Backend for a robotic <strong>laboratory slide-processing pipeline</strong>: orders arrive from a website,
-          the robot GUI or the API, and every slide is tracked by QR code from planning to the output magazine.
-        </p>
-        <ol class="pipeline mono" aria-label="Slide lifecycle">
-          <li><span>order</span></li>
-          <li><span>queued</span></li>
-          <li><span>cassette</span></li>
-          <li><span>picked</span></li>
-          <li><span>processing</span></li>
-          <li><span>output</span></li>
-        </ol>
-        <ul class="feature-points">
-          <li>Designed and implemented a <strong>RESTful backend</strong> with FastAPI, SQLAlchemy and PostgreSQL.</li>
-          <li><strong>State-machine logic</strong> that enforces valid robotic workflow transitions, with priority queueing and error-event logging.</li>
-          <li><strong>QR-based sample tracking</strong> and <strong>role-based access control</strong> for lab operators.</li>
-          <li>Schema design and <strong>Alembic migrations</strong> for a multi-stage slide-handling pipeline.</li>
-        </ul>
-        <ul class="chips"><li>FastAPI</li><li>SQLAlchemy</li><li>PostgreSQL</li><li>Alembic</li><li>Robotics</li></ul>
+
+        <div class="project">
+          <div class="project-head">
+            <span class="when mono now">Sep 2026 — Present</span>
+            <h4>Multi-agent LLM system for autonomous lab automation</h4>
+          </div>
+          <p class="feature-lead">
+            I designed and built a multi-agent system that turns <strong>natural-language lab protocols</strong>
+            (e.g. <span class="mono q">"run experiment 1"</span>, including Danish-language input) into
+            <strong>robot execution</strong>.
+          </p>
+          <div class="flow mono" aria-label="System overview: protocol, Agent 1, action schema, Agent 2 over MCP, digital twin and robot">
+            <div class="node"><b>protocol</b><small>natural language · DA / EN</small></div>
+            <div class="edge"><i></i></div>
+            <div class="node accent"><b>Agent 1</b><small>DFM-Mimir · LoRA</small></div>
+            <div class="edge"><i></i></div>
+            <div class="node"><b>action schema</b><small>validated · → behaviour trees</small></div>
+            <div class="edge"><i></i></div>
+            <div class="node accent"><b>Agent 2</b><small>robot skills via MCP</small></div>
+            <div class="edge"><i></i></div>
+            <div class="node"><b>Isaac Sim</b><small>Dobot MG400 digital twin</small></div>
+          </div>
+          <div class="agents">
+            <div>
+              <h5 class="mono">agent 1 · compiler</h5>
+              <p>A LoRA-fine-tuned Danish foundation model (<strong>DFM-Mimir</strong>) compiles protocols into a structured,
+                validated action schema, and is being extended to emit <strong>behaviour trees</strong> with retries and fallbacks.</p>
+            </div>
+            <div>
+              <h5 class="mono">agent 2 · executor</h5>
+              <p>Maps actions to robot skills through a <strong>Model Context Protocol (MCP)</strong> server and runs them in
+                <strong>NVIDIA Isaac Sim</strong> on a digital twin of a Dobot MG400 arm: pick-and-place, physics-tuned grasping
+                and a web interface for launching runs.</p>
+            </div>
+            <div>
+              <h5 class="mono">safety · recovery</h5>
+              <p>When a step fails, Agent 2 proposes a fix itself; any action outside the plan requires
+                <strong>operator approval</strong>.</p>
+            </div>
+            <div>
+              <h5 class="mono">perception</h5>
+              <p>A deep-learning <strong>vision module</strong> detects and localises labware such as well plates and vials
+                for the real robot.</p>
+            </div>
+          </div>
+          <ul class="chips"><li>LLM agents</li><li>LoRA</li><li>MCP</li><li>Behaviour trees</li><li>Isaac Sim</li><li>Digital twin</li><li>Computer Vision</li></ul>
+        </div>
+
+        <div class="project">
+          <div class="project-head">
+            <span class="when mono">Feb 2026 — Sep 2026</span>
+            <h4>Backend for laboratory slide-processing automation</h4>
+          </div>
+          <p class="feature-lead">
+            Orders arrive from a website, the robot GUI or the API, and every slide is tracked by QR code from planning to
+            the output magazine.
+          </p>
+          <ol class="pipeline mono" aria-label="Slide lifecycle">
+            <li><span>order</span></li>
+            <li><span>queued</span></li>
+            <li><span>cassette</span></li>
+            <li><span>picked</span></li>
+            <li><span>processing</span></li>
+            <li><span>output</span></li>
+          </ol>
+          <ul class="feature-points">
+            <li>Designed and implemented a <strong>RESTful backend</strong> with FastAPI, SQLAlchemy and PostgreSQL.</li>
+            <li><strong>State-machine logic</strong> that enforces valid robotic workflow transitions, with priority queueing and error-event logging.</li>
+            <li><strong>QR-based sample tracking</strong> and <strong>role-based access control</strong> for lab operators.</li>
+            <li>Schema design and <strong>Alembic migrations</strong> for a multi-stage slide-handling pipeline.</li>
+          </ul>
+          <ul class="chips"><li>FastAPI</li><li>SQLAlchemy</li><li>PostgreSQL</li><li>Alembic</li></ul>
+        </div>
       </article>
 
       <ol class="timeline">
-        <li class="reveal upcoming">
-          <span class="when mono">From Jan 2027</span>
-          <div class="what">
-            <h3>Member · Young Academy Panel</h3>
-            <p class="org">DDSA — Danish Data Science Academy</p>
-            <p>Incoming member of the DDSA Young Academy Panel.</p>
-            <ul class="chips"><li>Data Science</li><li>Community</li></ul>
-          </div>
-        </li>
         <li class="reveal">
           <span class="when mono">Nov 2025 — Apr 2026</span>
           <div class="what">
@@ -171,6 +216,16 @@
           </div>
         </li>
         <li class="reveal">
+          <span class="when mono">Nov 2025 — Jan 2026</span>
+          <div class="what">
+            <h3>IT Student Assistant</h3>
+            <p class="org">QPurpose · Odense</p>
+            <p>Implemented 3D-CNN models for molecular docking with training and evaluation pipelines; research and
+              benchmarking in deep learning and QML; outreach and science communication.</p>
+            <ul class="chips"><li>3D-CNN</li><li>Drug Discovery</li><li>QML</li></ul>
+          </div>
+        </li>
+        <li class="reveal">
           <span class="when mono">Mar 2024 — Nov 2025</span>
           <div class="what">
             <h3>Research Fellowship in Quantum Computing</h3>
@@ -179,16 +234,6 @@
               classical constrained optimisation, quantum computer vision for vectorised sketch classification, and a
               quantum 3D-vision pipeline for novel view synthesis.</p>
             <ul class="chips"><li>Quantum RL</li><li>Qiskit</li><li>PyTorch</li></ul>
-          </div>
-        </li>
-        <li class="reveal">
-          <span class="when mono">Nov 2025 — Jan 2026</span>
-          <div class="what">
-            <h3>IT Student Assistant</h3>
-            <p class="org">QPurpose · Odense</p>
-            <p>Implemented 3D-CNN models for molecular docking with training and evaluation pipelines; research and
-              benchmarking in deep learning and QML; outreach and science communication.</p>
-            <ul class="chips"><li>3D-CNN</li><li>Drug Discovery</li><li>QML</li></ul>
           </div>
         </li>
         <li class="reveal">
@@ -204,10 +249,28 @@
       </ol>
     </section>
 
+    <!-- COMMUNITY -->
+    <section id="community" class="section">
+      <div class="section-head reveal">
+        <span class="idx mono">03</span><h2>Community &amp; Service</h2>
+      </div>
+      <article class="trust reveal">
+        <div class="trust-badge mono" aria-hidden="true">DDSA<span>YAP</span></div>
+        <div>
+          <p class="eyebrow mono"><span class="dot"></span>From January 2027</p>
+          <h3>Member, Young Academy Panel</h3>
+          <p class="org">DDSA — Danish Data Science Academy</p>
+          <p class="trust-text">Appointed to the Young Academy Panel, a group of 15 early-career data scientists studying
+            or working in Denmark, and contributing to the Danish data science community through DDSA.</p>
+          <ul class="chips"><li>Data Science</li><li>Community</li><li>Denmark</li></ul>
+        </div>
+      </article>
+    </section>
+
     <!-- RESEARCH -->
     <section id="research" class="section">
       <div class="section-head reveal">
-        <span class="idx mono">03</span><h2>Research &amp; Publications</h2>
+        <span class="idx mono">04</span><h2>Research &amp; Publications</h2>
       </div>
 
       <article class="pub reveal">
@@ -270,7 +333,7 @@
     <!-- EDUCATION -->
     <section id="education" class="section">
       <div class="section-head reveal">
-        <span class="idx mono">04</span><h2>Education</h2>
+        <span class="idx mono">05</span><h2>Education</h2>
       </div>
       <div class="edu-grid">
         <div class="edu reveal">
@@ -306,7 +369,7 @@
     <!-- PROJECTS -->
     <section id="projects" class="section">
       <div class="section-head reveal">
-        <span class="idx mono">05</span><h2>Selected Projects</h2>
+        <span class="idx mono">06</span><h2>Selected Projects</h2>
       </div>
       <div class="cards">
         <a class="card reveal" href="https://github.com/yeray142/hanai" target="_blank" rel="noopener">
@@ -357,7 +420,7 @@
     <!-- HONORS -->
     <section id="honors" class="section">
       <div class="section-head reveal">
-        <span class="idx mono">06</span><h2>Honors &amp; Certifications</h2>
+        <span class="idx mono">07</span><h2>Honors &amp; Certifications</h2>
       </div>
       <ul class="honors">
         <li class="reveal"><span class="mono year">2025</span><div><p class="t-title">3rd Best Average Grade, MSc in Computer Vision</p><p class="t-meta">Universitat Autònoma de Barcelona</p></div></li>
@@ -378,22 +441,22 @@
     <!-- SKILLS -->
     <section id="skills" class="section">
       <div class="section-head reveal">
-        <span class="idx mono">07</span><h2>Toolbox</h2>
+        <span class="idx mono">08</span><h2>Toolbox</h2>
       </div>
       <div class="skills">
         <div class="skill-group reveal"><h3 class="mono">quantum</h3><p>Qiskit · PennyLane · Variational quantum circuits · Quantum encodings · QGNNs</p></div>
         <div class="skill-group reveal"><h3 class="mono">ml / dl</h3><p>PyTorch · TensorFlow · scikit-learn · NumPy · Pandas · Matplotlib</p></div>
+        <div class="skill-group reveal"><h3 class="mono">llm / robotics</h3><p>LoRA fine-tuning · Multi-agent systems · MCP · Behaviour trees · NVIDIA Isaac Sim</p></div>
         <div class="skill-group reveal"><h3 class="mono">vision</h3><p>OpenCV · NeRF · Implicit neural representations · 3D reconstruction · 3D-CNNs</p></div>
         <div class="skill-group reveal"><h3 class="mono">languages</h3><p>Python · C++ · Rust · Java · Lua · LaTeX</p></div>
-        <div class="skill-group reveal"><h3 class="mono">backend</h3><p>FastAPI · SQLAlchemy · Alembic · PostgreSQL · Spring · MySQL</p></div>
-        <div class="skill-group reveal"><h3 class="mono">tools</h3><p>Git · Linux · Jupyter · LaTeX · VS Code</p></div>
+        <div class="skill-group reveal"><h3 class="mono">backend</h3><p>FastAPI · SQLAlchemy · Alembic · PostgreSQL · Spring · Git · Linux</p></div>
       </div>
     </section>
 
     <!-- CONTACT -->
     <section id="contact" class="section contact">
       <div class="section-head reveal">
-        <span class="idx mono">08</span><h2>Contact</h2>
+        <span class="idx mono">09</span><h2>Contact</h2>
       </div>
       <p class="contact-lead reveal">Open to research collaborations, new ideas and roles in
         quantum machine learning, computer vision and robotic automation.</p>
