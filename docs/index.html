@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yeray Cordero Carrasco — Quantum Machine Learning &amp; Computer Vision</title>
-  <meta name="description" content="Yeray Cordero Carrasco — Computer Vision engineer and Quantum Machine Learning researcher. MSc in Computer Vision, MSc student in Quantum Computing at SDU, researcher at the Computer Vision Center (CVC).">
+  <meta name="description" content="Yeray Cordero Carrasco — Computer Vision engineer and Quantum Machine Learning researcher. IT Student Assistant at SDU Robotics (lab automation), MSc student in Quantum Computing at SDU, MSc in Computer Vision.">
   <meta name="author" content="Yeray Cordero Carrasco">
   <meta property="og:title" content="Yeray Cordero Carrasco">
-  <meta property="og:description" content="Quantum Machine Learning · Computer Vision · 3D Vision">
+  <meta property="og:description" content="Quantum Machine Learning · Computer Vision · Lab Automation">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://github.com/yeray142.png">
   <meta name="theme-color" content="#0b0d10">
@@ -28,10 +28,11 @@
     <a class="brand" href="#top" aria-label="Home"><span class="ket">|yeray⟩</span></a>
     <nav aria-label="Sections">
       <a href="#about">About</a>
-      <a href="#research">Research</a>
       <a href="#experience">Experience</a>
+      <a href="#research">Research</a>
       <a href="#education">Education</a>
       <a href="#projects">Projects</a>
+      <a href="#honors">Honors</a>
       <a href="#contact">Contact</a>
     </nav>
     <button class="theme" type="button" aria-label="Toggle colour theme">
@@ -45,15 +46,15 @@
     <section class="hero">
       <canvas id="circuit" aria-hidden="true"></canvas>
       <div class="hero-inner">
-        <p class="eyebrow mono reveal">Odense, Denmark · Barcelona, Spain</p>
+        <p class="eyebrow mono reveal"><span class="dot"></span>Currently at SDU Robotics · Odense, Denmark</p>
         <h1 class="reveal">Yeray Cordero<br><span class="muted">Carrasco</span></h1>
         <p class="lead reveal">
-          Computer Vision engineer and researcher in
+          Computer Vision engineer working on
           <span class="rotator mono" aria-live="polite"><span id="rotate">Quantum Machine Learning</span><span class="caret">▍</span></span>
         </p>
         <p class="sub reveal">
-          I build hybrid classical–quantum models for vision: from sketch recognition to
-          quantum neural radiance fields for 3D reconstruction.
+          I build software for robotic lab automation at SDU Robotics, and research hybrid
+          classical–quantum models for vision — from sketch recognition to quantum neural radiance fields.
         </p>
         <div class="cta reveal">
           <a class="btn primary" href="https://github.com/yeray142" target="_blank" rel="noopener">
@@ -61,7 +62,7 @@
             GitHub
           </a>
           <a class="btn" href="https://www.linkedin.com/in/yeray142/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn" href="#research">Publications</a>
+          <a class="btn" href="#experience">Experience</a>
         </div>
       </div>
       <a class="scroll-hint" href="#about" aria-label="Scroll to About"><span></span></a>
@@ -75,46 +76,138 @@
       <div class="about-grid">
         <div class="about-text reveal">
           <p>
-            I'm a Computer Science engineer working at the intersection of <strong>deep computer vision</strong>
-            and <strong>quantum machine learning</strong>. I hold an MSc in Computer Vision from the
-            Barcelona inter-university programme and I'm currently pursuing an MSc in Quantum Computing at the
-            <strong>University of Southern Denmark (SDU)</strong>.
+            I'm a Computer Engineer working at the intersection of <strong>deep computer vision</strong>,
+            <strong>quantum machine learning</strong> and <strong>robotics</strong>. I hold an MSc in Computer Vision
+            from the Universitat Autònoma de Barcelona (with honours on my thesis) and I'm currently pursuing an MSc in
+            Quantum Computing at the <strong>University of Southern Denmark (SDU)</strong>.
           </p>
           <p>
-            Since 2024 I've been a researcher in the Quantum Machine Learning group at the
-            <strong>Computer Vision Center (CVC)</strong> in Barcelona, where my work focuses on hybrid
-            classical–quantum architectures, implicit neural representations and 3D vision. At SDU I work as a
-            student assistant at <strong>QPurpose</strong>, applying QML to drug discovery.
+            Today I work as an IT Student Assistant at <strong>SDU Robotics</strong>, where I design and build the backend
+            of a <strong>laboratory slide-processing automation</strong> system: robotic workflow state machines, QR-based
+            sample tracking and role-based access, on FastAPI and PostgreSQL.
           </p>
           <p>
-            I care about rigorous, reproducible research and well-engineered open-source code — most of what I
-            build lives on GitHub.
+            Before that I spent two years in the Quantum Machine Learning group of the
+            <strong>Computer Vision Center (CVC)</strong> in Barcelona, where I developed Q-NeRF, a quantum neural radiance
+            field for 3D reconstruction. From January 2027 I'll be a member of the
+            <strong>DDSA Young Academy Panel</strong> of the Danish Data Science Academy.
           </p>
         </div>
         <aside class="about-card reveal">
           <img src="https://github.com/yeray142.png?size=320" alt="Yeray Cordero Carrasco" width="160" height="160" loading="lazy">
           <dl class="facts mono">
-            <div><dt>focus</dt><dd>QML · CV · 3D Vision</dd></div>
-            <div><dt>now</dt><dd>MSc Quantum Computing @ SDU</dd></div>
-            <div><dt>lab</dt><dd>QML group @ CVC</dd></div>
-            <div><dt>stack</dt><dd>PyTorch · Qiskit · PennyLane</dd></div>
+            <div><dt>now</dt><dd>IT Student Assistant @ SDU Robotics</dd></div>
+            <div><dt>study</dt><dd>MSc Quantum Computing @ SDU</dd></div>
+            <div><dt>next</dt><dd>DDSA Young Academy Panel '27</dd></div>
+            <div><dt>focus</dt><dd>QML · CV · Lab Automation</dd></div>
+            <div><dt>stack</dt><dd>PyTorch · Qiskit · FastAPI</dd></div>
           </dl>
         </aside>
       </div>
       <ul class="interests reveal">
         <li>Quantum Machine Learning</li>
-        <li>Hybrid Classical–Quantum Architectures</li>
+        <li>Laboratory Automation</li>
         <li>Deep Learning</li>
         <li>3D Vision &amp; NeRFs</li>
-        <li>Implicit Neural Representations</li>
-        <li>Quantum Computing</li>
+        <li>Hybrid Classical–Quantum Architectures</li>
+        <li>Backend Systems</li>
+        <li>Data Science</li>
       </ul>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="section-head reveal">
+        <span class="idx mono">02</span><h2>Experience</h2>
+      </div>
+
+      <article class="feature reveal">
+        <div class="feature-head">
+          <div>
+            <p class="eyebrow mono"><span class="dot"></span>Current · Feb 2026 — Present</p>
+            <h3>IT Student Assistant · Lab Automation</h3>
+            <p class="org">SDU Robotics · University of Southern Denmark · Odense (hybrid, part-time)</p>
+          </div>
+        </div>
+        <p class="feature-lead">
+          Backend for a robotic <strong>laboratory slide-processing pipeline</strong>: orders arrive from a website,
+          the robot GUI or the API, and every slide is tracked by QR code from planning to the output magazine.
+        </p>
+        <ol class="pipeline mono" aria-label="Slide lifecycle">
+          <li><span>order</span></li>
+          <li><span>queued</span></li>
+          <li><span>cassette</span></li>
+          <li><span>picked</span></li>
+          <li><span>processing</span></li>
+          <li><span>output</span></li>
+        </ol>
+        <ul class="feature-points">
+          <li>Designed and implemented a <strong>RESTful backend</strong> with FastAPI, SQLAlchemy and PostgreSQL.</li>
+          <li><strong>State-machine logic</strong> that enforces valid robotic workflow transitions, with priority queueing and error-event logging.</li>
+          <li><strong>QR-based sample tracking</strong> and <strong>role-based access control</strong> for lab operators.</li>
+          <li>Schema design and <strong>Alembic migrations</strong> for a multi-stage slide-handling pipeline.</li>
+        </ul>
+        <ul class="chips"><li>FastAPI</li><li>SQLAlchemy</li><li>PostgreSQL</li><li>Alembic</li><li>Robotics</li></ul>
+      </article>
+
+      <ol class="timeline">
+        <li class="reveal upcoming">
+          <span class="when mono">From Jan 2027</span>
+          <div class="what">
+            <h3>Member · Young Academy Panel</h3>
+            <p class="org">DDSA — Danish Data Science Academy</p>
+            <p>Incoming member of the DDSA Young Academy Panel.</p>
+            <ul class="chips"><li>Data Science</li><li>Community</li></ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when mono">Nov 2025 — Apr 2026</span>
+          <div class="what">
+            <h3>Research Assistant</h3>
+            <p class="org">Computer Vision Center (CVC) · Barcelona (remote, part-time)</p>
+            <p>Research and development of quantum neural radiance field (Q-NeRF) methods for 3D reconstruction and
+              novel view synthesis; preparation of papers, proposals and dissertation materials in QML.</p>
+            <ul class="chips"><li>Q-NeRF</li><li>3D Vision</li><li>QML</li></ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when mono">Mar 2024 — Nov 2025</span>
+          <div class="what">
+            <h3>Research Fellowship in Quantum Computing</h3>
+            <p class="org">Computer Vision Center (CVC) · Cerdanyola del Vallès</p>
+            <p>Maria Capdevila Research Fellow in the Quantum Machine Learning group: quantum reinforcement learning for
+              classical constrained optimisation, quantum computer vision for vectorised sketch classification, and a
+              quantum 3D-vision pipeline for novel view synthesis.</p>
+            <ul class="chips"><li>Quantum RL</li><li>Qiskit</li><li>PyTorch</li></ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when mono">Nov 2025 — Jan 2026</span>
+          <div class="what">
+            <h3>IT Student Assistant</h3>
+            <p class="org">QPurpose · Odense</p>
+            <p>Implemented 3D-CNN models for molecular docking with training and evaluation pipelines; research and
+              benchmarking in deep learning and QML; outreach and science communication.</p>
+            <ul class="chips"><li>3D-CNN</li><li>Drug Discovery</li><li>QML</li></ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when mono">Sep 2023 — Jun 2024</span>
+          <div class="what">
+            <h3>IT Student Intern</h3>
+            <p class="org">NTT DATA Europe &amp; Latam · Barcelona</p>
+            <p>Built and maintained an API-triggering microservice in Spring (Java), supported AI document-processing
+              projects, and designed a visualisation dashboard for an AI-powered bank document analysis system.</p>
+            <ul class="chips"><li>Java</li><li>Spring</li><li>Python</li></ul>
+          </div>
+        </li>
+      </ol>
     </section>
 
     <!-- RESEARCH -->
     <section id="research" class="section">
       <div class="section-head reveal">
-        <span class="idx mono">02</span><h2>Research &amp; Publications</h2>
+        <span class="idx mono">03</span><h2>Research &amp; Publications</h2>
       </div>
 
       <article class="pub reveal">
@@ -156,7 +249,7 @@
           <span class="mono year">2025</span>
           <div>
             <p class="t-title">Quantum Implicit Neural Representations for 3D Scene Reconstruction</p>
-            <p class="t-meta">MSc in Computer Vision · Supervised by F. Vilariño &amp; P. García-Molina ·
+            <p class="t-meta">MSc in Computer Vision, UAB · Honours · Supervised by F. Vilariño &amp; P. García-Molina ·
               <a href="https://github.com/yeray142/quantum-nerf" target="_blank" rel="noopener">code ↗</a>
             </p>
           </div>
@@ -165,50 +258,13 @@
           <span class="mono year">2024</span>
           <div>
             <p class="t-title">Quantum Graph Neural Networks for the Travelling Salesperson Problem</p>
-            <p class="t-meta">BSc in Computer Science, UAB · Supervised by F. Vilariño ·
+            <p class="t-meta">BSc in Computer Engineering, UAB · Matrícula d'Honor · Supervised by F. Vilariño ·
               <a href="https://github.com/yeray142/QML-QGNN" target="_blank" rel="noopener">code ↗</a>
               <a href="https://qml.cvc.uab.es/wp-content/uploads/2024/08/TFG_YERAY.pdf" target="_blank" rel="noopener">report ↗</a>
             </p>
           </div>
         </div>
       </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section">
-      <div class="section-head reveal">
-        <span class="idx mono">03</span><h2>Experience</h2>
-      </div>
-      <ol class="timeline">
-        <li class="reveal">
-          <span class="when mono">Nov 2025 — Present</span>
-          <div class="what">
-            <h3>Student Assistant</h3>
-            <p class="org">QPurpose · University of Southern Denmark (SDU)</p>
-            <p>Quantum machine learning applied to drug discovery.</p>
-            <ul class="chips"><li>QML</li><li>Drug Discovery</li></ul>
-          </div>
-        </li>
-        <li class="reveal">
-          <span class="when mono">Mar 2024 — Present</span>
-          <div class="what">
-            <h3>Researcher · Quantum Machine Learning group</h3>
-            <p class="org">Computer Vision Center (CVC) · Barcelona</p>
-            <p>Research-driven development of hybrid classical–quantum models for computer vision:
-              quantum sketch classification and quantum neural radiance fields (Q-NeRF) for 3D reconstruction.</p>
-            <ul class="chips"><li>QML</li><li>3D Vision</li><li>NeRF</li><li>PyTorch</li></ul>
-          </div>
-        </li>
-        <li class="reveal">
-          <span class="when mono">Sep 2023 — Jul 2024</span>
-          <div class="what">
-            <h3>Student Intern</h3>
-            <p class="org">NTT DATA · Spain</p>
-            <p>Java development support and project management within enterprise software projects.</p>
-            <ul class="chips"><li>Java</li><li>Spring</li><li>Project Management</li></ul>
-          </div>
-        </li>
-      </ol>
     </section>
 
     <!-- EDUCATION -->
@@ -218,28 +274,31 @@
       </div>
       <div class="edu-grid">
         <div class="edu reveal">
-          <span class="when mono">2025 — Present</span>
+          <span class="when mono">Aug 2025 — Jul 2027</span>
           <h3>MSc in Quantum Computing</h3>
           <p class="org">University of Southern Denmark (SDU)</p>
           <p class="loc">Odense, Denmark</p>
         </div>
         <div class="edu reveal">
-          <span class="when mono">2024 — 2025</span>
+          <span class="when mono">Sep 2024 — Sep 2025</span>
           <h3>MSc in Computer Vision</h3>
-          <p class="org">UAB · UPF · UPC · UB · UOC</p>
+          <p class="org">Universitat Autònoma de Barcelona · UPF · UPC · UB · UOC</p>
           <p class="loc">Barcelona, Spain</p>
+          <p class="grade mono">8.9 / 10 · 3rd best average grade · thesis with honours</p>
         </div>
         <div class="edu reveal">
-          <span class="when mono">2020 — 2024</span>
-          <h3>BSc in Computer Science</h3>
+          <span class="when mono">Sep 2020 — Jun 2024</span>
+          <h3>Bachelor's in Computer Engineering</h3>
           <p class="org">Universitat Autònoma de Barcelona (UAB)</p>
           <p class="loc">Barcelona, Spain</p>
+          <p class="grade mono">8.69 / 10 · 57 ECTS with honours · thesis Matrícula d'Honor</p>
         </div>
         <div class="edu reveal">
-          <span class="when mono">2022 — 2023</span>
-          <h3>Undergraduate Exchange</h3>
+          <span class="when mono">Sep 2022 — Jul 2023</span>
+          <h3>BE in Artificial Intelligence · Exchange</h3>
           <p class="org">Chung-Ang University (중앙대학교)</p>
           <p class="loc">Seoul, South Korea</p>
+          <p class="grade mono">8.5 / 10</p>
         </div>
       </div>
     </section>
@@ -295,28 +354,49 @@
       <p class="reveal"><a class="more mono" href="https://github.com/yeray142?tab=repositories" target="_blank" rel="noopener">all repositories →</a></p>
     </section>
 
+    <!-- HONORS -->
+    <section id="honors" class="section">
+      <div class="section-head reveal">
+        <span class="idx mono">06</span><h2>Honors &amp; Certifications</h2>
+      </div>
+      <ul class="honors">
+        <li class="reveal"><span class="mono year">2025</span><div><p class="t-title">3rd Best Average Grade, MSc in Computer Vision</p><p class="t-meta">Universitat Autònoma de Barcelona</p></div></li>
+        <li class="reveal"><span class="mono year">2025</span><div><p class="t-title">Honours on Master's Thesis</p><p class="t-meta">Quantum Implicit Neural Representations for Novel View Synthesis and 3D Reconstruction · UAB</p></div></li>
+        <li class="reveal"><span class="mono year">2024</span><div><p class="t-title">1st Place, Datathon UAB 2024 — Space Optimisation Challenge</p><p class="t-meta">The Magic Datathon · Universitat Autònoma de Barcelona</p></div></li>
+        <li class="reveal"><span class="mono year">2024</span><div><p class="t-title">Maria Capdevila Research Fellowship</p><p class="t-meta">Computer Vision Center · Quantum Machine Learning group</p></div></li>
+        <li class="reveal"><span class="mono year">2024</span><div><p class="t-title">Matrícula d'Honor, Bachelor's Thesis</p><p class="t-meta">Universitat Autònoma de Barcelona</p></div></li>
+      </ul>
+      <h3 class="subhead reveal">Certifications</h3>
+      <div class="certs reveal mono">
+        <span>Machine Learning with Python — IBM · 2024</span>
+        <span>Data Engineering with Rust — Duke University · 2024</span>
+        <span>Rust Fundamentals — Duke University · 2024</span>
+        <span>First Certificate in English — Cambridge · 2021</span>
+      </div>
+    </section>
+
     <!-- SKILLS -->
     <section id="skills" class="section">
       <div class="section-head reveal">
-        <span class="idx mono">06</span><h2>Toolbox</h2>
+        <span class="idx mono">07</span><h2>Toolbox</h2>
       </div>
       <div class="skills">
         <div class="skill-group reveal"><h3 class="mono">quantum</h3><p>Qiskit · PennyLane · Variational quantum circuits · Quantum encodings · QGNNs</p></div>
         <div class="skill-group reveal"><h3 class="mono">ml / dl</h3><p>PyTorch · TensorFlow · scikit-learn · NumPy · Pandas · Matplotlib</p></div>
-        <div class="skill-group reveal"><h3 class="mono">vision</h3><p>OpenCV · NeRF · Implicit neural representations · 3D reconstruction</p></div>
+        <div class="skill-group reveal"><h3 class="mono">vision</h3><p>OpenCV · NeRF · Implicit neural representations · 3D reconstruction · 3D-CNNs</p></div>
         <div class="skill-group reveal"><h3 class="mono">languages</h3><p>Python · C++ · Rust · Java · Lua · LaTeX</p></div>
-        <div class="skill-group reveal"><h3 class="mono">engineering</h3><p>Git · Linux · Jupyter · Spring · MySQL · PostgreSQL</p></div>
-        <div class="skill-group reveal"><h3 class="mono">design</h3><p>Photoshop · Canva · Markdown docs</p></div>
+        <div class="skill-group reveal"><h3 class="mono">backend</h3><p>FastAPI · SQLAlchemy · Alembic · PostgreSQL · Spring · MySQL</p></div>
+        <div class="skill-group reveal"><h3 class="mono">tools</h3><p>Git · Linux · Jupyter · LaTeX · VS Code</p></div>
       </div>
     </section>
 
     <!-- CONTACT -->
     <section id="contact" class="section contact">
       <div class="section-head reveal">
-        <span class="idx mono">07</span><h2>Contact</h2>
+        <span class="idx mono">08</span><h2>Contact</h2>
       </div>
       <p class="contact-lead reveal">Open to research collaborations, new ideas and roles in
-        quantum machine learning and computer vision.</p>
+        quantum machine learning, computer vision and robotic automation.</p>
       <div class="contact-links reveal">
         <a class="btn primary" href="mailto:yeray142@pm.me">yeray142@pm.me</a>
         <a class="btn" href="https://github.com/yeray142" target="_blank" rel="noopener">github.com/yeray142</a>

@@ -40,7 +40,7 @@
   onScroll();
 
   /* ---------- rotating role (typewriter) ---------- */
-  const roles = ['Quantum Machine Learning', 'Deep Computer Vision', '3D Vision & NeRFs', 'Hybrid Quantum–Classical Models'];
+  const roles = ['Quantum Machine Learning', 'Deep Computer Vision', 'Robotic Lab Automation', '3D Vision & NeRFs'];
   const el = document.getElementById('rotate');
   if (!reduced) {
     let r = 0, n = roles[0].length, deleting = true;

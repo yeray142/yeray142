@@ -5,27 +5,32 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2512.12683-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2512.12683)
 [![CVC](https://img.shields.io/badge/CVC-QML%20group-555?style=flat-square)](https://qml.cvc.uab.es/yeray-cordero/)
 
-> Computer Vision engineer and Quantum Machine Learning researcher · MSc in Computer Vision · MSc student in Quantum Computing at SDU · Researcher at the Computer Vision Center (CVC).
+> Computer Vision engineer and Quantum Machine Learning researcher based in Odense, Denmark · IT Student Assistant at **SDU Robotics** (lab automation) · MSc student in Quantum Computing at SDU · Incoming member of the **DDSA Young Academy Panel** (2027).
 
 ## About me
 
-I'm a passionate learner and practitioner in the fields of **Machine Learning**, **Deep Learning**, and **Quantum Computing**. My curiosity and enthusiasm for these areas drive me to explore the cutting edge of technology and research.
+I'm a passionate learner and practitioner in the fields of **Machine Learning**, **Deep Learning**, **Quantum Computing** and **Robotic Lab Automation**. My curiosity and enthusiasm for these areas drive me to explore the cutting edge of technology and research.
 
 ### 💻 Work Experience
 
-| Position        | Company          | Start Date | End Date   | Responsibilities                                                    
-|-----------------|------------------|------------|------------|---------------------------------------------------------------------
-| Student Intern  | NTT Data: Spain  | 09/2023    | 07/2024    | <ul><li>Java coding assistance</li><li>Project management</li></ul> 
-
+| Position | Organization | Dates | Highlights |
+|---|---|---|---|
+| **IT Student Assistant** | SDU Robotics, Odense | 02/2026 – Present | RESTful backend for laboratory slide-processing automation (FastAPI, SQLAlchemy, PostgreSQL); state machines for robotic workflow enforcement, QR-based sample tracking, role-based access control; Alembic migrations |
+| IT Student Assistant | QPurpose, Odense | 11/2025 – 01/2026 | 3D-CNN models for molecular docking; DL and QML benchmarking |
+| IT Student Intern | NTT DATA Europe & Latam, Barcelona | 09/2023 – 06/2024 | Spring microservice; AI document-processing support; dashboard for AI-powered bank document analysis |
 
 ### 🔬 Research
 
-I'm a researcher in the **Quantum Machine Learning group** at the **Computer Vision Center (CVC)**, working on hybrid classical–quantum architectures, implicit neural representations and 3D vision.
+From 2024 to 2026 I was part of the **Quantum Machine Learning group** at the **Computer Vision Center (CVC)**, working on hybrid classical–quantum architectures, implicit neural representations and 3D vision.
 
-| Position        | Institution/Organization       | Start Date | End Date   | Research Area                  
-|-----------------|--------------------------------|------------|------------|--------------------------------
-| Student Assistant | Qpurpose, Southern Denmark University   | 11/2025    | Present    | Quantum Machine Learning (QML), Drug Discovery
-| Research Intern | Computer Vision Center (CVC)   | 03/2024    | Present    | Quantum Machine Learning (QML), 3D Vision
+| Position | Institution | Dates | Research Area |
+|---|---|---|---|
+| Research Assistant | Computer Vision Center (CVC) | 11/2025 – 04/2026 | Quantum neural radiance fields (Q-NeRF), 3D reconstruction |
+| Research Fellowship in Quantum Computing | Computer Vision Center (CVC) | 03/2024 – 11/2025 | Maria Capdevila Research Fellow: quantum RL, quantum sketch classification, quantum 3D vision |
+
+### 🤝 Community
+
+- **DDSA Young Academy Panel** (Danish Data Science Academy) — member from January 2027.
 
 ### 📄 Publications
 
@@ -38,14 +43,21 @@ I'm a researcher in the **Quantum Machine Learning group** at the **Computer Vis
 
 ### 🎓 Education
 
-I hold a degree in **Computer Science**, which has provided me with a strong foundation in algorithmic thinking, software development, and the theoretical aspects of computing.
+| Degree | Institution | Location | Dates | Notes |
+|---|---|---|---|---|
+| Master's in Quantum Computing | SDU Southern Denmark University | Odense, Denmark | 08/2025 – 07/2027 | |
+| Master's in Computer Vision | UAB, UPF, UPC, UB, UOC | Barcelona, Spain | 09/2024 – 09/2025 | 8.9/10 · 3rd best average grade · thesis with honours |
+| Bachelor's in Computer Engineering | UAB Universitat Autònoma de Barcelona | Barcelona, Spain | 09/2020 – 06/2024 | 8.69/10 · thesis Matrícula d'Honor |
+| BE in Artificial Intelligence (exchange) | CAU Chung-Ang University (중앙대학교) | Seoul, Korea | 09/2022 – 07/2023 | 8.5/10 |
 
-| Degree           | Institution                        | Location      | Start Date | End Date   
-|------------------|------------------------------------|---------------|------------|------------
-| Master's in Quantum Computing | SDU Southern Denmark University | Odense, Denmark | 09/2025 | Present
-| Master's in Computer Vision | UAB, UPF, UPC, UB, UOC | Barcelona, Spain | 09/2024 | 09/2025
-| Bachelor's in Computer Science | UAB Universitat Autònoma de Barcelona | Barcelona, Spain | 09/2020    | 07/2024    
-| Undergraduate Exchange Student | CAU Chung-Ang University (중앙대학교)     | Seoul, Korea         | 09/2022    | 07/2023   
+### 🏆 Honors & Certifications
+
+- 3rd Best Average Grade, MSc in Computer Vision — UAB (2025)
+- Honours on Master's Thesis — UAB (2025)
+- 1st Place, Datathon UAB 2024 — Space Optimisation Challenge (2024)
+- Maria Capdevila Research Fellowship — Computer Vision Center (2024)
+- Matrícula d'Honor, Bachelor's Thesis — UAB (2024)
+- Certifications: Machine Learning with Python (IBM), Data Engineering with Rust and Rust Fundamentals (Duke University), First Certificate in English (Cambridge)
 
 ### 🎯 Projects
 
@@ -112,7 +124,7 @@ Hack_FGC is an application developed to address the challenge presented by Ferro
 | Languages | ![Python](https://img.shields.io/badge/PyThon-3670A0.svg?style=for-the-badge&logo=Python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)  ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) |
 | Quantum Computing | ![Qiskit](https://img.shields.io/badge/Qiskit-%236929C4.svg?style=for-the-badge&logo=Qiskit&logoColor=white) ![PennyLane](https://img.shields.io/badge/PennyLane-%23000000.svg?style=for-the-badge&logoColor=white)                                                                                       |
 | ML/DL             | ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) |
-| Frameworks/Libraries | ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) |
+| Frameworks/Libraries | ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white) |
 | IDEs/Platforms | ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white) ![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Notepad++](https://img.shields.io/badge/Notepad++-90E59A.svg?style=for-the-badge&logo=notepad%2b%2b&logoColor=black) |
 | Databases | ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) |
 | Design | ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) |
