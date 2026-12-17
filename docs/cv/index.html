@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV · Yeray Cordero Carrasco</title>
+  <meta name="description" content="Curriculum vitae of Yeray Cordero Carrasco: Computer Vision engineer and Quantum Machine Learning researcher.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b0d10'/><text x='16' y='21.5' font-family='monospace' font-size='14' font-weight='700' fill='%237ee0c3' text-anchor='middle'>|y⟩</text></svg>">
+  <link rel="stylesheet" href="cv.css">
+</head>
+<body>
+  <header class="bar" role="banner">
+    <a class="back" href="../">← yeray142</a>
+    <div class="actions">
+      <a class="btn primary" id="dl-pdf" href="cv.pdf" download="Yeray_Cordero_Carrasco_CV.pdf">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
+        Download PDF
+      </a>
+      <a class="btn" href="cv.tex" download="cv.tex" title="LaTeX source, ready for Overleaf">.tex</a>
+      <button class="btn ghost" id="login-btn" type="button" title="Owner sign-in to edit the CV">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg>
+        <span>Edit</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Edit toolbar (owner only) -->
+  <div class="editbar" id="editbar" hidden>
+    <div class="who"><img id="who-avatar" alt="" width="22" height="22"><span id="who-name"></span><span class="pill">editing</span></div>
+    <div class="status" id="status" aria-live="polite"></div>
+    <div class="edit-actions">
+      <button class="btn" id="json-btn" type="button">JSON</button>
+      <button class="btn" id="discard-btn" type="button">Discard</button>
+      <button class="btn primary" id="save-btn" type="button">Save &amp; publish</button>
+      <button class="btn ghost" id="logout-btn" type="button">Sign out</button>
+    </div>
+  </div>
+
+  <main class="desk">
+    <article class="paper" id="cv" aria-label="Curriculum vitae">
+      <p class="loading">Loading CV…</p>
+    </article>
+    <p class="note" id="foot-note">Rendered from <code>cv.json</code> · the PDF is compiled with LaTeX from the same data.</p>
+  </main>
+
+  <!-- Sign-in dialog -->
+  <dialog id="login-dlg" class="dlg">
+    <form method="dialog" id="login-form">
+      <h2>Sign in with GitHub</h2>
+      <p class="muted">Only <b>@yeray142</b> can edit this CV. Your token stays in this browser and is only sent to
+        <code>api.github.com</code>.</p>
+      <ol class="steps">
+        <li><a id="pat-link" href="#" target="_blank" rel="noopener">Create a fine-grained token ↗</a> for the
+          <code>yeray142/yeray142</code> repository with <b>Contents: Read and write</b>
+          (optionally <b>Actions: Read</b> to see the PDF rebuild status).</li>
+        <li>Paste it here:</li>
+      </ol>
+      <input id="token-input" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" required>
+      <label class="check"><input type="checkbox" id="remember"> Remember on this device</label>
+      <p class="err" id="login-err" hidden></p>
+      <div class="dlg-actions">
+        <button class="btn" value="cancel" formnovalidate>Cancel</button>
+        <button class="btn primary" id="login-submit" value="ok">Sign in</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Raw JSON dialog -->
+  <dialog id="json-dlg" class="dlg wide">
+    <form method="dialog">
+      <h2>Edit raw JSON</h2>
+      <p class="muted">Full control over every field. Inline markup: <code>**bold**</code> and <code>*italic*</code>.</p>
+      <textarea id="json-text" spellcheck="false"></textarea>
+      <p class="err" id="json-err" hidden></p>
+      <div class="dlg-actions">
+        <button class="btn" value="cancel" formnovalidate>Cancel</button>
+        <button class="btn primary" id="json-apply" value="ok">Apply</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="cv.js" defer></script>
+</body>
+</html>

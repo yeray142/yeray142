@@ -1,0 +1,327 @@
+{
+  "name": "Yeray Cordero Carrasco",
+  "contact": [
+    "Odense, DK",
+    "yeraycorderocarrasco@gmail.com",
+    "github.com/yeray142",
+    "yeray142.github.io/yeray142"
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "title": "Summary",
+      "body": "Computer Vision Engineer with a strong foundation in deep learning and artificial intelligence, complemented by a growing focus on quantum machine learning and robotic laboratory automation. Currently building multi-agent LLM systems that turn natural-language lab protocols into robot execution at SDU Robotics. Experienced in research-driven development and motivated by transforming advanced algorithms into impactful real-world intelligent systems."
+    },
+    {
+      "type": "entries",
+      "title": "Professional Experience",
+      "items": [
+        {
+          "org": "SDU Robotics, Southern Denmark University",
+          "location": "Odense, Denmark",
+          "role": "IT Student Assistant",
+          "dates": "Feb 2026 - Present",
+          "bullets": [
+            "**Multi-agent LLM system for autonomous lab automation (Sep 2026 - Present):** designed and built a system that turns natural-language lab protocols, including Danish-language input, into robot execution.",
+            "Agent 1, a LoRA fine-tuned Danish foundation model (DFM-Mimir), compiles protocols into a structured, validated action schema; currently being extended to emit behaviour trees with retries and fallbacks.",
+            "Agent 2 maps actions to robot skills through a Model Context Protocol (MCP) server and runs them in NVIDIA Isaac Sim on a digital twin of a Dobot MG400 arm, with pick-and-place, physics-tuned grasping and a web interface for launching runs. Failed steps trigger self-proposed fixes, and off-plan actions require operator approval.",
+            "Deep-learning vision module that detects and localizes labware such as well plates and vials for the real robot.",
+            "**Laboratory slide-processing automation backend (Feb 2026 - Sep 2026):** RESTful backend using FastAPI, SQLAlchemy and PostgreSQL, with state machine logic for robotic workflow enforcement, QR-based sample tracking, role-based access control, and Alembic migrations for a multi-stage slide handling pipeline."
+          ]
+        },
+        {
+          "org": "Computer Vision Center, Universitat Autònoma de Barcelona",
+          "location": "Barcelona, Catalonia (Remote)",
+          "role": "IT Research Assistant",
+          "dates": "Nov 2025 - Apr 2026",
+          "bullets": [
+            "Research and development of quantum neural radiance field (Q-NeRF) methods for 3D reconstruction and novel view synthesis.",
+            "Preparation of research papers, proposals, and dissertation materials in Quantum Machine Learning."
+          ]
+        },
+        {
+          "org": "QPurpose, Centre for Quantum Mathematics, Southern Denmark University",
+          "location": "Odense, Denmark",
+          "role": "IT Student Assistant",
+          "dates": "Nov 2025 - Jan 2026",
+          "bullets": [
+            "Implemented 3D-CNN models for molecular docking and built training and evaluation pipelines.",
+            "Performed research and benchmarking in Deep Learning and Quantum Machine Learning.",
+            "Contributed to departmental outreach and scientific communication activities."
+          ]
+        },
+        {
+          "org": "Computer Vision Center, Universitat Autònoma de Barcelona",
+          "location": "Barcelona, Catalonia",
+          "role": "Research Fellowship Intern (Maria Capdevila Research Fellowship)",
+          "dates": "Mar 2024 - Nov 2025",
+          "bullets": [
+            "Exploration of quantum reinforcement learning solutions for well-known classical constraint optimization problems.",
+            "Sketch processing analysis using quantum computer vision for hand-written vectorized image classification.",
+            "Development and design of a quantum 3D vision pipeline for novel view synthesis and 3D reconstruction."
+          ]
+        },
+        {
+          "org": "NTT Data Spain",
+          "location": "Barcelona, Catalonia",
+          "role": "Software Developer Intern",
+          "dates": "Sep 2023 - Jun 2024",
+          "bullets": [
+            "Development and maintenance of an API triggering microservice using Spring in Java.",
+            "Support to the engineering team in AI document processing projects and tasks.",
+            "Design and development of a visualization dashboard for a bank document AI analyzer."
+          ]
+        }
+      ],
+      "style": "italic"
+    },
+    {
+      "type": "entries",
+      "title": "Education",
+      "items": [
+        {
+          "org": "Southern Denmark University",
+          "location": "Odense, Denmark",
+          "role": "MSc Quantum Computing",
+          "dates": "Aug 2025 - Jul 2027 (expected)",
+          "bullets": []
+        },
+        {
+          "org": "Universitat Autònoma de Barcelona",
+          "location": "Barcelona, Catalonia",
+          "role": "MEng Computer Vision (Grade: 8.9/10, thesis with honors)",
+          "dates": "Sep 2024 - Sep 2025",
+          "bullets": []
+        },
+        {
+          "org": "Chung-Ang University",
+          "location": "Seoul, South Korea",
+          "role": "Exchange Programme, BE Artificial Intelligence (Grade: 8.5/10)",
+          "dates": "Sep 2022 - Jul 2023",
+          "bullets": []
+        },
+        {
+          "org": "Universitat Autònoma de Barcelona",
+          "location": "Barcelona, Catalonia",
+          "role": "BEng Computer Engineering (Grade: 8.69/10, thesis with honors)",
+          "dates": "Sep 2020 - Jun 2024",
+          "bullets": []
+        }
+      ],
+      "style": "plain"
+    },
+    {
+      "type": "entries",
+      "title": "Community & Service",
+      "items": [
+        {
+          "org": "DDSA, Danish Data Science Academy",
+          "location": "Denmark",
+          "role": "Member, Young Academy Panel",
+          "dates": "From Jan 2027",
+          "bullets": []
+        }
+      ],
+      "style": "plain"
+    },
+    {
+      "type": "table",
+      "title": "Skills",
+      "rows": [
+        [
+          "Programming Languages:",
+          "Python, Java, C++, Rust, Bash"
+        ],
+        [
+          "Deep Learning / Machine Learning:",
+          "PyTorch, TensorFlow, HuggingFace, Scikit-learn"
+        ],
+        [
+          "LLMs and Agents:",
+          "LoRA fine-tuning, multi-agent systems, Model Context Protocol (MCP), behaviour trees"
+        ],
+        [
+          "Computer Vision Libraries:",
+          "OpenCV, Detectron2, Nerfstudio, Ultralytics (YOLO)"
+        ],
+        [
+          "Robotics and Simulation:",
+          "NVIDIA Isaac Sim, digital twins, Dobot MG400"
+        ],
+        [
+          "Quantum Computing Platforms:",
+          "Qiskit, PennyLane, Cirq"
+        ],
+        [
+          "Backend and Databases:",
+          "FastAPI, SQLAlchemy, PostgreSQL, Alembic, Spring"
+        ],
+        [
+          "Development Tools:",
+          "JIRA, GitHub, GitLab, WandB, Docker"
+        ]
+      ]
+    },
+    {
+      "type": "paragraphs",
+      "title": "Publications",
+      "items": [
+        "Y. Cordero, P. García-Molina, and F. Vilariño, *Quantum Implicit Neural Representations for 3D Scene Reconstruction and Novel View Synthesis*, arXiv:2512.12683 [quant-ph], 2025.",
+        "Y. Cordero, S. Biswas, F. Vilariño, and M. Bilkis, *Hybrid Classical-Quantum Architecture for Vectorised Image Classification of Hand-Written Sketches*, arXiv:2407.06416 [quant-ph], 2024."
+      ]
+    },
+    {
+      "type": "paragraphs",
+      "title": "Posters & Presentations",
+      "items": [
+        "Y. Cordero, P. García-Molina, and F. Vilariño, *Quantum Implicit Neural Representations for 3D Scene Reconstruction and Novel View Synthesis*, Poster presentation at QUANTUMatter2026, 6th Quantum Matter International Conference & Expo, Barcelona, Spain, Apr 2026."
+      ]
+    },
+    {
+      "type": "projects",
+      "title": "Projects",
+      "items": [
+        {
+          "name": "Quantum NeRF",
+          "tech": "Python, PyTorch, PennyLane, Nerfstudio",
+          "url": "https://github.com/yeray142/quantum-nerf",
+          "desc": "Hybrid quantum-classical neural radiance fields for 3D reconstruction and novel view synthesis (MSc thesis)."
+        },
+        {
+          "name": "Hanai",
+          "tech": "Python, PyTorch, PennyLane",
+          "url": "https://github.com/yeray142/hanai",
+          "desc": "Library of quantum-enhanced neural network layers and architectures for computer vision."
+        },
+        {
+          "name": "Human Action Recognition",
+          "tech": "Python, PyTorch, Torchvision, WandB",
+          "url": "https://github.com/mcv-m6-video/mcv-c6-2025-team1",
+          "desc": "Human action recognition using the Ball Action Spotting 2025 dataset."
+        },
+        {
+          "name": "Multimodal Recognition",
+          "tech": "Python, PyTorch, Detectron2, Ultralytics (YOLO), HuggingFace",
+          "url": "https://github.com/carmecorbi/mcv-c5-team1",
+          "desc": "Object detection, segmentation, image captioning, and generative modeling with diffusion models and large language models (LLMs)."
+        },
+        {
+          "name": "Road Traffic Monitoring",
+          "tech": "Python, PyTorch, Detectron2, Ultralytics (YOLO), HuggingFace, WandB",
+          "url": "https://github.com/mcv-m6-video/mcv-c6-2025-team1",
+          "desc": "Road traffic monitoring by analyzing video sequences to detect and track vehicles across frames and multiple cameras."
+        },
+        {
+          "name": "Museum Painting Retrieval",
+          "tech": "Python, OpenCV",
+          "url": "",
+          "desc": "Simple query-by-example image retrieval system to identify paintings from a museum image collection."
+        },
+        {
+          "name": "EYMO Robot Assistant",
+          "tech": "Python, FastAPI, Arduino / Raspberry Pi, Google Cloud Platform, TensorFlow, Flutter",
+          "url": "https://github.com/xavi-burgos99/eymo",
+          "desc": "Robotic companion blending ML and GenAI, with a Flutter Android app for robot control."
+        }
+      ]
+    },
+    {
+      "type": "awards",
+      "title": "Awards",
+      "items": [
+        {
+          "title": "3rd Best Average Grade at Master's in Computer Vision",
+          "org": "Universitat Autònoma de Barcelona",
+          "desc": "Recognized for the 3rd best average grade at the MEng in Computer Vision.",
+          "date": "Sep 2025"
+        },
+        {
+          "title": "Honors on Master's Degree Thesis",
+          "org": "Universitat Autònoma de Barcelona",
+          "desc": "Best grade at the MEng in Computer Vision final degree thesis.",
+          "date": "Sep 2025"
+        },
+        {
+          "title": "Winners at The Magic Datathon UAB 2024",
+          "org": "Universitat Autònoma de Barcelona",
+          "desc": "1st position in the UAB Space Optimisation Challenge.",
+          "date": "Oct 2024"
+        },
+        {
+          "title": "Maria Capdevila Research Fellowship",
+          "org": "Computer Vision Center",
+          "desc": "Awarded to the most qualified applicant for the research fellowship.",
+          "date": "Jun 2024"
+        },
+        {
+          "title": "Honors on Bachelor's Degree Thesis",
+          "org": "Universitat Autònoma de Barcelona",
+          "desc": "Recognized by unanimity of all members of the committee.",
+          "date": "Feb 2024"
+        }
+      ]
+    },
+    {
+      "type": "certs",
+      "title": "Licenses & Certifications",
+      "items": [
+        {
+          "org": "IBM",
+          "date": "Dec 2024",
+          "name": "Machine Learning with Python"
+        },
+        {
+          "org": "Duke University",
+          "date": "Jul 2024",
+          "name": "Data Engineering with Rust"
+        },
+        {
+          "org": "Universitat Autònoma de Barcelona",
+          "date": "Jul 2024",
+          "name": "Reliable and Efficient Programming with Rust"
+        },
+        {
+          "org": "Duke University",
+          "date": "May 2024",
+          "name": "Rust Fundamentals"
+        },
+        {
+          "org": "Cambridge Assessment English",
+          "date": "Dec 2021",
+          "name": "First Certificate in English (FCE)"
+        }
+      ]
+    },
+    {
+      "type": "inline",
+      "title": "Languages",
+      "items": [
+        {
+          "name": "Catalan",
+          "level": "Native"
+        },
+        {
+          "name": "Spanish",
+          "level": "Native"
+        },
+        {
+          "name": "English",
+          "level": "Fluent, C1"
+        },
+        {
+          "name": "Korean",
+          "level": "Basic"
+        },
+        {
+          "name": "Danish",
+          "level": "Basic, A1"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "References",
+      "body": "Available upon request."
+    }
+  ]
+}

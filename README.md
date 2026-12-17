@@ -1,6 +1,7 @@
 # Hi there, I'm Yeray Cordero 👋
 
 [![Website](https://img.shields.io/badge/Website-yeray142.github.io%2Fyeray142-0b0d10?style=flat-square&logo=githubpages&logoColor=7ee0c3)](https://yeray142.github.io/yeray142/)
+[![CV](https://img.shields.io/badge/CV-PDF-111?style=flat-square&logo=latex&logoColor=white)](https://yeray142.github.io/yeray142/cv/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yeray142-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yeray142/)
 [![arXiv](https://img.shields.io/badge/arXiv-2512.12683-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2512.12683)
 [![CVC](https://img.shields.io/badge/CVC-QML%20group-555?style=flat-square)](https://qml.cvc.uab.es/yeray-cordero/)
