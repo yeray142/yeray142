@@ -367,3 +367,85 @@ h2 { font-size: clamp(1.6rem, 3.6vw, 2.1rem); font-weight: 650; }
   .feature { padding: 22px; }
   .pipeline { font-size: .62rem; }
 }
+
+/* ---------- SDU Robotics: two projects ---------- */
+.feature-org { padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+.project { padding: 26px 0 4px; }
+.project + .project { border-top: 1px dashed var(--line); margin-top: 26px; }
+.project-head { display: flex; flex-direction: column; gap: 4px; }
+.project-head h4 { margin: 0; font-size: 1.12rem; font-weight: 620; letter-spacing: -.01em; }
+.when.now { color: var(--accent); }
+.q { color: var(--fg); background: var(--bg-2); padding: 1px 6px; border-radius: 4px; font-size: .85em; }
+
+/* agent flow diagram */
+.flow {
+  display: grid; grid-template-columns: 1fr 28px 1fr 28px 1fr 28px 1fr 28px 1fr;
+  align-items: center; margin: 4px 0 26px;
+}
+.node {
+  border: 1px solid var(--line); border-radius: 8px; padding: 10px 8px; text-align: center;
+  background: var(--bg); display: flex; flex-direction: column; gap: 3px; min-height: 64px; justify-content: center;
+  animation: glow 7.5s linear infinite;
+}
+.node b { font-size: .78rem; font-weight: 600; color: var(--fg); }
+.node small { font-size: .64rem; color: var(--fg-3); line-height: 1.35; }
+.node.accent { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); }
+.node.accent b { color: var(--accent); }
+.flow > .node:nth-child(1) { animation-delay: 0s; }
+.flow > .node:nth-child(3) { animation-delay: 1.5s; }
+.flow > .node:nth-child(5) { animation-delay: 3s; }
+.flow > .node:nth-child(7) { animation-delay: 4.5s; }
+.flow > .node:nth-child(9) { animation-delay: 6s; }
+@keyframes glow {
+  0%, 16% { box-shadow: 0 0 0 1px var(--accent), 0 0 18px color-mix(in srgb, var(--accent) 25%, transparent); }
+  26%, 100% { box-shadow: none; }
+}
+.edge { position: relative; height: 1px; background: var(--line); }
+.edge i {
+  position: absolute; top: -2.5px; left: 0; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--accent); opacity: 0; animation: hop 7.5s linear infinite;
+}
+.flow > .edge:nth-child(2) i { animation-delay: .9s; }
+.flow > .edge:nth-child(4) i { animation-delay: 2.4s; }
+.flow > .edge:nth-child(6) i { animation-delay: 3.9s; }
+.flow > .edge:nth-child(8) i { animation-delay: 5.4s; }
+@keyframes hop { 0% { left: 0; opacity: 1; } 8% { left: calc(100% - 6px); opacity: 1; } 9%, 100% { opacity: 0; } }
+
+.agents { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px 28px; margin: 0 0 20px; }
+.agents h5 { margin: 0 0 4px; font-size: .74rem; font-weight: 500; color: var(--accent); }
+.agents p { margin: 0; color: var(--fg-2); font-size: .92rem; }
+.agents strong { color: var(--fg); font-weight: 600; }
+
+/* ---------- community / trust ---------- */
+.trust {
+  display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: center;
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--line)); border-radius: 14px; padding: 30px;
+  background:
+    radial-gradient(500px 200px at 0% 50%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 70%),
+    var(--card);
+}
+.trust-badge {
+  width: 120px; height: 120px; border-radius: 50%; display: grid; place-content: center; text-align: center;
+  border: 1px solid var(--accent); color: var(--accent); font-weight: 700; font-size: 1.2rem; letter-spacing: .06em;
+  position: relative;
+}
+.trust-badge span { display: block; font-size: .7rem; color: var(--fg-2); font-weight: 500; letter-spacing: .2em; margin-top: 2px; }
+.trust-badge::after {
+  content: ""; position: absolute; inset: -8px; border-radius: 50%;
+  border: 1px dashed color-mix(in srgb, var(--accent) 50%, transparent);
+  animation: spin 24s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.trust h3 { font-size: 1.25rem; font-weight: 650; }
+.trust-text { color: var(--fg-2); margin: 0 0 14px; max-width: 640px; }
+
+@media (max-width: 860px) {
+  .flow { grid-template-columns: 1fr; gap: 0; }
+  .edge { width: 1px; height: 18px; margin: 0 auto; }
+  .edge i { display: none; }
+  .agents { grid-template-columns: 1fr; }
+}
+@media (max-width: 620px) {
+  .trust { grid-template-columns: 1fr; padding: 22px; }
+  .trust-badge { width: 90px; height: 90px; font-size: 1rem; }
+}
