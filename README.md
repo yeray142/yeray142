@@ -1,5 +1,12 @@
 # Hi there, I'm Yeray Cordero 👋
 
+[![Website](https://img.shields.io/badge/Website-yeray142.github.io%2Fyeray142-0b0d10?style=flat-square&logo=githubpages&logoColor=7ee0c3)](https://yeray142.github.io/yeray142/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-yeray142-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yeray142/)
+[![arXiv](https://img.shields.io/badge/arXiv-2512.12683-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2512.12683)
+[![CVC](https://img.shields.io/badge/CVC-QML%20group-555?style=flat-square)](https://qml.cvc.uab.es/yeray-cordero/)
+
+> Computer Vision engineer and Quantum Machine Learning researcher · MSc in Computer Vision · MSc student in Quantum Computing at SDU · Researcher at the Computer Vision Center (CVC).
+
 ## About me
 
 I'm a passionate learner and practitioner in the fields of **Machine Learning**, **Deep Learning**, and **Quantum Computing**. My curiosity and enthusiasm for these areas drive me to explore the cutting edge of technology and research.
@@ -13,12 +20,21 @@ I'm a passionate learner and practitioner in the fields of **Machine Learning**,
 
 ### 🔬 Research
 
-I'm involved with the **Computer Vision Center** for **Quantum Computing** research in the QML group.
+I'm a researcher in the **Quantum Machine Learning group** at the **Computer Vision Center (CVC)**, working on hybrid classical–quantum architectures, implicit neural representations and 3D vision.
 
 | Position        | Institution/Organization       | Start Date | End Date   | Research Area                  
 |-----------------|--------------------------------|------------|------------|--------------------------------
 | Student Assistant | Qpurpose, Southern Denmark University   | 11/2025    | Present    | Quantum Machine Learning (QML), Drug Discovery
 | Research Intern | Computer Vision Center (CVC)   | 03/2024    | Present    | Quantum Machine Learning (QML), 3D Vision
+
+### 📄 Publications
+
+- **Quantum Implicit Neural Representations for 3D Scene Reconstruction and Novel View Synthesis** (2025)<br>
+  **Y. Cordero**, P. García-Molina, F. Vilariño · [arXiv:2512.12683](https://arxiv.org/abs/2512.12683) · [code](https://github.com/yeray142/quantum-nerf)
+- **Hybrid Classical-Quantum Architecture for Vectorised Image Classification of Hand-Written Sketches** (2024)<br>
+  **Y. Cordero**, S. Biswas, F. Vilariño, M. Bilkis · [arXiv:2407.06416](https://arxiv.org/abs/2407.06416) · [code](https://github.com/yeray142/QDraw)
+
+**Theses:** MSc — *Quantum Implicit Neural Representations for 3D Scene Reconstruction* (2025) · BSc — *Quantum Graph Neural Networks for the TSP* (UAB, 2024, [code](https://github.com/yeray142/QML-QGNN))
 
 ### 🎓 Education
 
@@ -32,6 +48,13 @@ I hold a degree in **Computer Science**, which has provided me with a strong fou
 | Undergraduate Exchange Student | CAU Chung-Ang University (중앙대학교)     | Seoul, Korea         | 09/2022    | 07/2023   
 
 ### 🎯 Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [**Hanai**](https://github.com/yeray142/hanai) | Python library of quantum-enhanced neural network layers and architectures for computer vision | PyTorch · PennyLane |
+| [**Quantum NeRF**](https://github.com/yeray142/quantum-nerf) | Hybrid quantum–classical NeRF for 3D reconstruction and novel view synthesis (MSc thesis) | PyTorch · QML |
+| [**MQS Molecule Generation**](https://github.com/yeray142/mqs-molecule-generation) | In-company project with Molecular Quantum Solutions ApS and SDU | Python |
+
 #### 1. EYMO - Compact Robot with Voice Assistant
 **Description:**
 Eymo is a compact robotic companion blending machine learning and generative AI to create personalized and interactive experiences. It learns from its interactions, offering customized conversations, entertainment, and learning opportunities. Eymo is the perfect blend of technology and companionship, making every moment more engaging and enjoyable.
@@ -87,7 +110,7 @@ Hack_FGC is an application developed to address the challenge presented by Ferro
 | Classification    | Tools/Technologies                                                                                                                                                     |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Languages | ![Python](https://img.shields.io/badge/PyThon-3670A0.svg?style=for-the-badge&logo=Python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)  ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) |
-| Quantum Computing | ![Qiskit](https://img.shields.io/badge/Qiskit-%236929C4.svg?style=for-the-badge&logo=Qiskit&logoColor=white)                                                                                       |
+| Quantum Computing | ![Qiskit](https://img.shields.io/badge/Qiskit-%236929C4.svg?style=for-the-badge&logo=Qiskit&logoColor=white) ![PennyLane](https://img.shields.io/badge/PennyLane-%23000000.svg?style=for-the-badge&logoColor=white)                                                                                       |
 | ML/DL             | ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) |
 | Frameworks/Libraries | ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) |
 | IDEs/Platforms | ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white) ![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Notepad++](https://img.shields.io/badge/Notepad++-90E59A.svg?style=for-the-badge&logo=notepad%2b%2b&logoColor=black) |
@@ -107,6 +130,7 @@ Hack_FGC is an application developed to address the challenge presented by Ferro
 
 I'm always open to discussing new ideas, projects, or collaborations. Let's harness the power of technology to make a difference!
 
+- [Website](https://yeray142.github.io/yeray142/)
 - [LinkedIn](https://www.linkedin.com/in/yeray142/)
 - [Email](mailto:yeray142@pm.me)
 
