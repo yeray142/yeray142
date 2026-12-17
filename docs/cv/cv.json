@@ -22,11 +22,11 @@
           "role": "IT Student Assistant",
           "dates": "Feb 2026 - Present",
           "bullets": [
-            "**Multi-agent LLM system for autonomous lab automation (Sep 2026 - Present):** designed and built a system that turns natural-language lab protocols, including Danish-language input, into robot execution.",
+            "Designed and built a system that turns natural-language lab protocols, including Danish-language input, into robot execution.",
             "Agent 1, a LoRA fine-tuned Danish foundation model (DFM-Mimir), compiles protocols into a structured, validated action schema; currently being extended to emit behaviour trees with retries and fallbacks.",
             "Agent 2 maps actions to robot skills through a Model Context Protocol (MCP) server and runs them in NVIDIA Isaac Sim on a digital twin of a Dobot MG400 arm, with pick-and-place, physics-tuned grasping and a web interface for launching runs. Failed steps trigger self-proposed fixes, and off-plan actions require operator approval.",
             "Deep-learning vision module that detects and localizes labware such as well plates and vials for the real robot.",
-            "**Laboratory slide-processing automation backend (Feb 2026 - Sep 2026):** RESTful backend using FastAPI, SQLAlchemy and PostgreSQL, with state machine logic for robotic workflow enforcement, QR-based sample tracking, role-based access control, and Alembic migrations for a multi-stage slide handling pipeline."
+            "RESTful backend using FastAPI, SQLAlchemy and PostgreSQL, with state machine logic for robotic workflow enforcement, QR-based sample tracking, role-based access control, and Alembic migrations for a multi-stage slide handling pipeline."
           ]
         },
         {
