@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yeray Cordero Carrasco — Quantum Machine Learning &amp; Computer Vision</title>
+  <meta name="description" content="Yeray Cordero Carrasco — Computer Vision engineer and Quantum Machine Learning researcher. MSc in Computer Vision, MSc student in Quantum Computing at SDU, researcher at the Computer Vision Center (CVC).">
+  <meta name="author" content="Yeray Cordero Carrasco">
+  <meta property="og:title" content="Yeray Cordero Carrasco">
+  <meta property="og:description" content="Quantum Machine Learning · Computer Vision · 3D Vision">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://github.com/yeray142.png">
+  <meta name="theme-color" content="#0b0d10">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b0d10'/><text x='16' y='21.5' font-family='monospace' font-size='14' font-weight='700' fill='%237ee0c3' text-anchor='middle'>|y⟩</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Home"><span class="ket">|yeray⟩</span></a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" type="button" aria-label="Toggle colour theme">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <canvas id="circuit" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <p class="eyebrow mono reveal">Odense, Denmark · Barcelona, Spain</p>
+        <h1 class="reveal">Yeray Cordero<br><span class="muted">Carrasco</span></h1>
+        <p class="lead reveal">
+          Computer Vision engineer and researcher in
+          <span class="rotator mono" aria-live="polite"><span id="rotate">Quantum Machine Learning</span><span class="caret">▍</span></span>
+        </p>
+        <p class="sub reveal">
+          I build hybrid classical–quantum models for vision: from sketch recognition to
+          quantum neural radiance fields for 3D reconstruction.
+        </p>
+        <div class="cta reveal">
+          <a class="btn primary" href="https://github.com/yeray142" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+          <a class="btn" href="https://www.linkedin.com/in/yeray142/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="#research">Publications</a>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Scroll to About"><span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <span class="idx mono">01</span><h2>About</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a Computer Science engineer working at the intersection of <strong>deep computer vision</strong>
+            and <strong>quantum machine learning</strong>. I hold an MSc in Computer Vision from the
+            Barcelona inter-university programme and I'm currently pursuing an MSc in Quantum Computing at the
+            <strong>University of Southern Denmark (SDU)</strong>.
+          </p>
+          <p>
+            Since 2024 I've been a researcher in the Quantum Machine Learning group at the
+            <strong>Computer Vision Center (CVC)</strong> in Barcelona, where my work focuses on hybrid
+            classical–quantum architectures, implicit neural representations and 3D vision. At SDU I work as a
+            student assistant at <strong>QPurpose</strong>, applying QML to drug discovery.
+          </p>
+          <p>
+            I care about rigorous, reproducible research and well-engineered open-source code — most of what I
+            build lives on GitHub.
+          </p>
+        </div>
+        <aside class="about-card reveal">
+          <img src="https://github.com/yeray142.png?size=320" alt="Yeray Cordero Carrasco" width="160" height="160" loading="lazy">
+          <dl class="facts mono">
+            <div><dt>focus</dt><dd>QML · CV · 3D Vision</dd></div>
+            <div><dt>now</dt><dd>MSc Quantum Computing @ SDU</dd></div>
+            <div><dt>lab</dt><dd>QML group @ CVC</dd></div>
+            <div><dt>stack</dt><dd>PyTorch · Qiskit · PennyLane</dd></div>
+          </dl>
+        </aside>
+      </div>
+      <ul class="interests reveal">
+        <li>Quantum Machine Learning</li>
+        <li>Hybrid Classical–Quantum Architectures</li>
+        <li>Deep Learning</li>
+        <li>3D Vision &amp; NeRFs</li>
+        <li>Implicit Neural Representations</li>
+        <li>Quantum Computing</li>
+      </ul>
+    </section>
+
+    <!-- RESEARCH -->
+    <section id="research" class="section">
+      <div class="section-head reveal">
+        <span class="idx mono">02</span><h2>Research &amp; Publications</h2>
+      </div>
+
+      <article class="pub reveal">
+        <div class="pub-meta mono"><span class="year">2025</span><span class="tag">arXiv:2512.12683</span></div>
+        <h3><a href="https://arxiv.org/abs/2512.12683" target="_blank" rel="noopener">Quantum Implicit Neural Representations for 3D Scene Reconstruction and Novel View Synthesis</a></h3>
+        <p class="authors"><strong>Yeray Cordero</strong>, Paula García-Molina, Fernando Vilariño</p>
+        <p class="abstract">
+          Introduces <em>Q-NeRF</em>, a hybrid quantum–classical neural radiance field. Quantum encodings are
+          used to counter the spectral bias of implicit neural representations; hybrid models reach competitive
+          reconstruction quality under limited computational resources, with quantum modules especially helpful
+          for fine-scale, view-dependent appearance — a baseline for quantum neural rendering.
+        </p>
+        <div class="links mono">
+          <a href="https://arxiv.org/abs/2512.12683" target="_blank" rel="noopener">abstract ↗</a>
+          <a href="https://arxiv.org/pdf/2512.12683" target="_blank" rel="noopener">pdf ↗</a>
+          <a href="https://github.com/yeray142/quantum-nerf" target="_blank" rel="noopener">code ↗</a>
+        </div>
+      </article>
+
+      <article class="pub reveal">
+        <div class="pub-meta mono"><span class="year">2024</span><span class="tag">arXiv:2407.06416</span></div>
+        <h3><a href="https://arxiv.org/abs/2407.06416" target="_blank" rel="noopener">Hybrid Classical-Quantum Architecture for Vectorised Image Classification of Hand-Written Sketches</a></h3>
+        <p class="authors"><strong>Yeray Cordero</strong>, S. Biswas, Fernando Vilariño, M. Bilkis</p>
+        <p class="abstract">
+          Proposes vector-based representations of sketch drawings as a test bed for quantum machine learning,
+          moving beyond raster-pixel encodings, and reports encouraging results for primitive hybrid
+          classical–quantum architectures on a canonical sketch-recognition problem.
+        </p>
+        <div class="links mono">
+          <a href="https://arxiv.org/abs/2407.06416" target="_blank" rel="noopener">abstract ↗</a>
+          <a href="https://arxiv.org/pdf/2407.06416" target="_blank" rel="noopener">pdf ↗</a>
+          <a href="https://github.com/yeray142/QDraw" target="_blank" rel="noopener">code ↗</a>
+        </div>
+      </article>
+
+      <h3 class="subhead reveal">Theses</h3>
+      <div class="theses">
+        <div class="thesis reveal">
+          <span class="mono year">2025</span>
+          <div>
+            <p class="t-title">Quantum Implicit Neural Representations for 3D Scene Reconstruction</p>
+            <p class="t-meta">MSc in Computer Vision · Supervised by F. Vilariño &amp; P. García-Molina ·
+              <a href="https://github.com/yeray142/quantum-nerf" target="_blank" rel="noopener">code ↗</a>
+            </p>
+          </div>
+        </div>
+        <div class="thesis reveal">
+          <span class="mono year">2024</span>
+          <div>
+            <p class="t-title">Quantum Graph Neural Networks for the Travelling Salesperson Problem</p>
+            <p class="t-meta">BSc in Computer Science, UAB · Supervised by F. Vilariño ·
+              <a href="https://github.com/yeray142/QML-QGNN" target="_blank" rel="noopener">code ↗</a>
+              <a href="https://qml.cvc.uab.es/wp-content/uploads/2024/08/TFG_YERAY.pdf" target="_blank" rel="noopener">report ↗</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="section-head reveal">
+        <span class="idx mono">03</span><h2>Experience</h2>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="when mono">Nov 2025 — Present</span>
+          <div class="what">
+            <h3>Student Assistant</h3>
+            <p class="org">QPurpose · University of Southern Denmark (SDU)</p>
+            <p>Quantum machine learning applied to drug discovery.</p>
+            <ul class="chips"><li>QML</li><li>Drug Discovery</li></ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when mono">Mar 2024 — Present</span>
+          <div class="what">
+            <h3>Researcher · Quantum Machine Learning group</h3>
+            <p class="org">Computer Vision Center (CVC) · Barcelona</p>
+            <p>Research-driven development of hybrid classical–quantum models for computer vision:
+              quantum sketch classification and quantum neural radiance fields (Q-NeRF) for 3D reconstruction.</p>
+            <ul class="chips"><li>QML</li><li>3D Vision</li><li>NeRF</li><li>PyTorch</li></ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="when mono">Sep 2023 — Jul 2024</span>
+          <div class="what">
+            <h3>Student Intern</h3>
+            <p class="org">NTT DATA · Spain</p>
+            <p>Java development support and project management within enterprise software projects.</p>
+            <ul class="chips"><li>Java</li><li>Spring</li><li>Project Management</li></ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="section-head reveal">
+        <span class="idx mono">04</span><h2>Education</h2>
+      </div>
+      <div class="edu-grid">
+        <div class="edu reveal">
+          <span class="when mono">2025 — Present</span>
+          <h3>MSc in Quantum Computing</h3>
+          <p class="org">University of Southern Denmark (SDU)</p>
+          <p class="loc">Odense, Denmark</p>
+        </div>
+        <div class="edu reveal">
+          <span class="when mono">2024 — 2025</span>
+          <h3>MSc in Computer Vision</h3>
+          <p class="org">UAB · UPF · UPC · UB · UOC</p>
+          <p class="loc">Barcelona, Spain</p>
+        </div>
+        <div class="edu reveal">
+          <span class="when mono">2020 — 2024</span>
+          <h3>BSc in Computer Science</h3>
+          <p class="org">Universitat Autònoma de Barcelona (UAB)</p>
+          <p class="loc">Barcelona, Spain</p>
+        </div>
+        <div class="edu reveal">
+          <span class="when mono">2022 — 2023</span>
+          <h3>Undergraduate Exchange</h3>
+          <p class="org">Chung-Ang University (중앙대학교)</p>
+          <p class="loc">Seoul, South Korea</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <span class="idx mono">05</span><h2>Selected Projects</h2>
+      </div>
+      <div class="cards">
+        <a class="card reveal" href="https://github.com/yeray142/hanai" target="_blank" rel="noopener">
+          <div class="card-top mono"><span class="repo">yeray142/hanai</span><span class="arrow">↗</span></div>
+          <h3>Hanai</h3>
+          <p>Python library integrating quantum computing with computer vision: quantum-enhanced neural network layers and architectures for image recognition.</p>
+          <ul class="chips"><li>PyTorch</li><li>PennyLane</li><li>QML</li></ul>
+        </a>
+        <a class="card reveal" href="https://github.com/yeray142/quantum-nerf" target="_blank" rel="noopener">
+          <div class="card-top mono"><span class="repo">yeray142/quantum-nerf</span><span class="arrow">↗</span></div>
+          <h3>Quantum NeRF</h3>
+          <p>Hybrid quantum–classical neural radiance fields for 3D reconstruction and novel view synthesis — code for my MSc thesis and arXiv:2512.12683.</p>
+          <ul class="chips"><li>NeRF</li><li>3D Vision</li><li>QML</li></ul>
+        </a>
+        <a class="card reveal" href="https://github.com/yeray142/mqs-molecule-generation" target="_blank" rel="noopener">
+          <div class="card-top mono"><span class="repo">yeray142/mqs-molecule-generation</span><span class="arrow">↗</span></div>
+          <h3>MQS Molecule Generation</h3>
+          <p>In-company project with Molecular Quantum Solutions ApS and the University of Southern Denmark on molecule generation.</p>
+          <ul class="chips"><li>Drug Discovery</li><li>Python</li></ul>
+        </a>
+        <a class="card reveal" href="https://github.com/yeray142/QML-QGNN" target="_blank" rel="noopener">
+          <div class="card-top mono"><span class="repo">yeray142/QML-QGNN</span><span class="arrow">↗</span></div>
+          <h3>QML-QGNN</h3>
+          <p>Quantum graph neural networks for the Travelling Salesperson Problem, with reinforcement learning on equivariant quantum circuits. BSc thesis.</p>
+          <ul class="chips"><li>Qiskit</li><li>RL</li><li>EQC</li></ul>
+        </a>
+        <a class="card reveal" href="https://github.com/yeray142/QDraw" target="_blank" rel="noopener">
+          <div class="card-top mono"><span class="repo">yeray142/QDraw</span><span class="arrow">↗</span></div>
+          <h3>QDraw</h3>
+          <p>Quantum-enhanced sketch recognition inspired by Quick, Draw! — hybrid Qiskit + PyTorch models on vectorised drawings.</p>
+          <ul class="chips"><li>Qiskit</li><li>PyTorch</li><li>QML</li></ul>
+        </a>
+        <a class="card reveal" href="https://github.com/xavi-burgos99/eymo" target="_blank" rel="noopener">
+          <div class="card-top mono"><span class="repo">xavi-burgos99/eymo</span><span class="arrow">↗</span></div>
+          <h3>EYMO</h3>
+          <p>Compact robotic companion with a cloud voice assistant, Android/iOS control and obstacle &amp; edge detection.</p>
+          <ul class="chips"><li>Robotics</li><li>GenAI</li><li>Mobile</li></ul>
+        </a>
+      </div>
+
+      <h3 class="subhead reveal">Latest on GitHub <span class="mono live">● live</span></h3>
+      <div id="gh-repos" class="repos" aria-live="polite">
+        <p class="muted mono small">Loading repositories…</p>
+      </div>
+      <p class="reveal"><a class="more mono" href="https://github.com/yeray142?tab=repositories" target="_blank" rel="noopener">all repositories →</a></p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-head reveal">
+        <span class="idx mono">06</span><h2>Toolbox</h2>
+      </div>
+      <div class="skills">
+        <div class="skill-group reveal"><h3 class="mono">quantum</h3><p>Qiskit · PennyLane · Variational quantum circuits · Quantum encodings · QGNNs</p></div>
+        <div class="skill-group reveal"><h3 class="mono">ml / dl</h3><p>PyTorch · TensorFlow · scikit-learn · NumPy · Pandas · Matplotlib</p></div>
+        <div class="skill-group reveal"><h3 class="mono">vision</h3><p>OpenCV · NeRF · Implicit neural representations · 3D reconstruction</p></div>
+        <div class="skill-group reveal"><h3 class="mono">languages</h3><p>Python · C++ · Rust · Java · Lua · LaTeX</p></div>
+        <div class="skill-group reveal"><h3 class="mono">engineering</h3><p>Git · Linux · Jupyter · Spring · MySQL · PostgreSQL</p></div>
+        <div class="skill-group reveal"><h3 class="mono">design</h3><p>Photoshop · Canva · Markdown docs</p></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="section-head reveal">
+        <span class="idx mono">07</span><h2>Contact</h2>
+      </div>
+      <p class="contact-lead reveal">Open to research collaborations, new ideas and roles in
+        quantum machine learning and computer vision.</p>
+      <div class="contact-links reveal">
+        <a class="btn primary" href="mailto:yeray142@pm.me">yeray142@pm.me</a>
+        <a class="btn" href="https://github.com/yeray142" target="_blank" rel="noopener">github.com/yeray142</a>
+        <a class="btn" href="https://www.linkedin.com/in/yeray142/" target="_blank" rel="noopener">linkedin.com/in/yeray142</a>
+        <a class="btn" href="https://qml.cvc.uab.es/yeray-cordero/" target="_blank" rel="noopener">CVC profile</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span id="year">2026</span> Yeray Cordero Carrasco</span>
+    <span class="muted">⟨ψ|built with care|ψ⟩</span>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
