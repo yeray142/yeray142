@@ -10,252 +10,230 @@
   <meta property="og:description" content="Computer vision, quantum machine learning and robotic lab automation.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://github.com/yeray142.png">
-  <meta name="theme-color" content="#fbfaf6">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23fbfaf6'/><text x='16' y='23' font-family='Georgia,serif' font-size='20' font-style='italic' fill='%231f3f7a' text-anchor='middle'>y</text></svg>">
-  <link rel="preload" href="fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23d9480f'/><text x='16' y='22' font-family='Arial,sans-serif' font-size='17' font-weight='700' fill='white' text-anchor='middle'>y</text></svg>">
+  <link rel="preload" href="fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="page">
+  <header class="bar">
+    <a class="wordmark" href="#">yeray<span>.</span></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="cv/">CV</a>
+    </nav>
+  </header>
 
-    <!-- ============ SIDEBAR ============ -->
-    <aside class="side">
-      <img class="me" src="https://github.com/yeray142.png?size=360" alt="Photo of Yeray Cordero Carrasco" width="180" height="180">
-      <h1 class="name">Yeray Cordero Carrasco</h1>
-      <p class="role">Computer vision engineer &amp; quantum ML researcher</p>
-      <p class="where">Odense, Denmark</p>
-      <p class="badge-line"><span class="mark">Incoming member of the <a href="#service">DDSA Young Academy Panel</a> (2027)</span></p>
-      <ul class="links">
-        <li><a href="mailto:yeray142@pm.me">yeray142@pm.me</a></li>
-        <li><a href="https://github.com/yeray142">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/yeray142/">LinkedIn</a></li>
-        <li><a href="https://qml.cvc.uab.es/yeray-cordero/">CVC profile</a></li>
-        <li><a href="cv/">CV</a> <span class="dim">(<a href="cv/cv.pdf" download="Yeray_Cordero_Carrasco_CV.pdf">pdf</a>)</span></li>
+  <main>
+    <!-- ================= INTRO ================= -->
+    <section class="intro">
+      <div class="intro-text">
+        <h1><span class="name-u">Yeray Cordero Carrasco</span></h1>
+        <p class="tagline">Computer vision engineer and quantum ML researcher, building LLM agents for lab robots in Odense, Denmark.</p>
+      </div>
+      <figure class="polaroid">
+        <img src="https://github.com/yeray142.png?size=400" alt="Photo of Yeray" width="150" height="150">
+        <span class="hand note-hej">hej!</span>
+      </figure>
+    </section>
+
+    <section class="about prose">
+      <p>
+        I'm a computer engineer working somewhere between <b>deep computer vision</b>, <b>quantum machine learning</b>
+        and <b>robotics</b>. I did my MSc in Computer Vision in Barcelona (Universitat Autònoma de Barcelona, thesis with
+        honours) and I'm now doing an MSc in Quantum Computing at the University of Southern Denmark.
+      </p>
+      <p>
+        Day to day I work at <a href="https://www.sdu.dk/en/forskning/sdurobotics">SDU Robotics</a> on laboratory
+        automation: right now a multi-agent LLM system that turns lab protocols written in plain language (Danish
+        included) into robot execution in a digital twin. Before that I built the backend for a slide-processing
+        pipeline in the same lab.
+      </p>
+      <p>
+        For two years before that I was part of the Quantum Machine Learning group at the
+        <a href="https://qml.cvc.uab.es/">Computer Vision Center</a>, where I worked on Q-NeRF, a quantum neural radiance
+        field for 3D reconstruction.
+      </p>
+      <p class="contact">
+        <a href="mailto:yeray142@pm.me">Email</a>
+        <a href="https://github.com/yeray142">GitHub</a>
+        <a href="https://www.linkedin.com/in/yeray142/">LinkedIn</a>
+        <a href="cv/">CV</a>
+        <a href="cv/cv.pdf" download="Yeray_Cordero_Carrasco_CV.pdf">CV as PDF</a>
+      </p>
+    </section>
+
+    <!-- ================= RECENTLY ================= -->
+    <section class="block" id="news">
+      <h2>Recently</h2>
+      <ul class="rows">
+        <li><span class="what">Joining the <a href="#service">DDSA Young Academy Panel</a></span><span class="date">Jan 2027</span></li>
+        <li><span class="what">Started the multi-agent lab automation system at SDU Robotics</span><span class="date">Sep 2026</span></li>
+        <li><span class="what">Q-NeRF poster at QUANTUMatter2026, Barcelona</span><span class="date">Apr 2026</span></li>
+        <li><span class="what">Joined SDU Robotics</span><span class="date">Feb 2026</span></li>
+        <li><span class="what">Q-NeRF preprint on <a href="https://arxiv.org/abs/2512.12683">arXiv</a></span><span class="date">Dec 2025</span></li>
+        <li><span class="what">MSc Computer Vision done: thesis with honours, 3rd best grade</span><span class="date">Sep 2025</span></li>
       </ul>
-      <nav class="toc" aria-label="On this page">
-        <a href="#about">About</a>
-        <a href="#news">News</a>
-        <a href="#work">Work</a>
-        <a href="#service">Service</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#honors">Honors</a>
-      </nav>
-    </aside>
+    </section>
 
-    <!-- ============ MAIN ============ -->
-    <main class="main">
+    <!-- ================= WORK ================= -->
+    <section class="block" id="work">
+      <h2>Work</h2>
 
-      <section id="about">
-        <p class="hello">Hi, I'm Yeray.</p>
-        <p>
-          I'm a computer engineer working somewhere between <b>deep computer vision</b>,
-          <b>quantum machine learning</b> and <b>robotics</b>. I did my MSc in Computer Vision in Barcelona
-          (Universitat Autònoma de Barcelona, thesis with honours) and I'm now doing an MSc in Quantum Computing
-          at the <a href="https://www.sdu.dk/en">University of Southern Denmark</a>.
-        </p>
-        <p>
-          Day to day I work at <a href="https://www.sdu.dk/en/forskning/sdurobotics">SDU Robotics</a> on laboratory
-          automation: right now a multi-agent LLM system that turns lab protocols written in plain language
-          (Danish included) into robot execution in a digital twin. Before that I built the backend for a slide-processing
-          pipeline in the same lab.
-        </p>
-        <p>
-          For two years before that I was part of the Quantum Machine Learning group at the
-          <a href="https://qml.cvc.uab.es/">Computer Vision Center</a>, where I worked on Q-NeRF, a quantum neural
-          radiance field for 3D reconstruction. I care about rigorous research and well-built code; most of what I
-          make ends up on <a href="https://github.com/yeray142">GitHub</a>.
-        </p>
-      </section>
+      <div class="job">
+        <div class="job-line"><span class="what"><b>SDU Robotics</b> <span class="muted">IT Student Assistant</span></span><span class="date">Feb 2026 to now</span></div>
+        <p class="muted small">University of Southern Denmark, Odense. Part-time, hybrid. Two projects so far.</p>
+      </div>
 
-      <section id="news">
-        <h2>News</h2>
-        <ul class="news">
-          <li><time>Jan 2027</time><span>Joining the <a href="https://ddsa.dk/yap/">Young Academy Panel</a> of the Danish Data Science Academy.</span></li>
-          <li><time>Sep 2026</time><span>Started building a multi-agent LLM system for lab automation at SDU Robotics (<a href="#lab-agents">see the figure below</a>).</span></li>
-          <li><time>Apr 2026</time><span>Presented a poster on Q-NeRF at QUANTUMatter2026 in Barcelona.</span></li>
-          <li><time>Feb 2026</time><span>Joined SDU Robotics as an IT student assistant.</span></li>
-          <li><time>Dec 2025</time><span>Q-NeRF preprint is out on <a href="https://arxiv.org/abs/2512.12683">arXiv</a>.</span></li>
-          <li><time>Sep 2025</time><span>Finished the MSc in Computer Vision: thesis with honours and the 3rd best average grade of the cohort.</span></li>
-        </ul>
-      </section>
+      <article class="proj" id="lab-agents">
+        <div class="proj-head"><h3>Multi-agent LLM system for lab automation</h3><span class="date">Sep 2026 to now</span></div>
+        <div class="prose">
+          <p>
+            A scientist writes something like <i>"Kør eksperiment 1"</i> and the robot does it. <b>Agent 1</b> is a
+            LoRA fine-tuned Danish foundation model (DFM-Mimir) that compiles the protocol into a structured, validated
+            action schema; I'm extending it to emit behaviour trees with retries and fallbacks. <b>Agent 2</b> maps the
+            actions to robot skills through an MCP server and runs them in NVIDIA Isaac Sim on a digital twin of a Dobot
+            MG400 arm (pick-and-place, physics-tuned grasping, a web UI to launch runs). If a step fails, Agent 2 proposes
+            a fix on its own, but anything outside the plan needs an operator's approval. A deep-learning vision module
+            finds well plates and vials for the real robot.
+          </p>
+        </div>
+      </article>
 
-      <!-- ============ WORK ============ -->
-      <section id="work">
-        <h2>Work</h2>
-
-        <div class="job now">
-          <div class="job-head">
-            <h3>SDU Robotics <span class="dim">· University of Southern Denmark</span></h3>
-            <span class="when">Feb 2026 to now</span>
+      <figure class="fig wide" id="fig-agents">
+        <div class="fig-bar">
+          <div class="seg" role="tablist" aria-label="Steps of the pipeline">
+            <button data-step="0">Ask</button>
+            <button data-step="1">Compile</button>
+            <button data-step="2">Plan</button>
+            <button data-step="3">Execute</button>
+            <button data-step="4">Recover</button>
           </div>
-          <p class="job-role">IT Student Assistant, part-time (Odense, hybrid). I've worked on two projects here.</p>
-
-          <article class="proj" id="lab-agents">
-            <h4>1. Multi-agent LLM system for autonomous lab automation <span class="when">Sep 2026 to now</span></h4>
-            <p>
-              A scientist writes something like <i>"Kør eksperiment 1"</i> and the robot does it.
-              Two agents sit in between. <b>Agent 1</b> is a LoRA fine-tuned Danish foundation model (DFM-Mimir)
-              that compiles the protocol into a structured, validated action schema; I'm extending it to emit
-              behaviour trees with retries and fallbacks. <b>Agent 2</b> maps those actions to robot skills through a
-              Model Context Protocol (MCP) server and runs them in NVIDIA Isaac Sim on a digital twin of a Dobot MG400
-              arm (pick-and-place, physics-tuned grasping, and a web UI to launch runs). If a step fails, Agent 2
-              proposes a fix on its own, but anything outside the plan needs an operator to approve it. A
-              deep-learning vision module finds and localises labware such as well plates and vials for the real robot.
-            </p>
-
-            <figure class="fig" id="fig-agents">
-              <div class="fig-steps" role="tablist" aria-label="Steps of the pipeline">
-                <button data-step="0">1. ask</button>
-                <button data-step="1">2. compile</button>
-                <button data-step="2">3. plan</button>
-                <button data-step="3">4. execute</button>
-                <button data-step="4">5. something fails</button>
-                <button class="play" type="button" aria-label="Play all steps">▶ play</button>
-              </div>
-              <svg class="sketch" viewBox="0 0 900 470" role="img" aria-label="Sketch of the multi-agent lab automation system"></svg>
-              <figcaption class="fig-cap"><span class="fig-n">Fig. 1.</span> <span class="cap-text"></span></figcaption>
-            </figure>
-          </article>
-
-          <article class="proj">
-            <h4>2. Backend for slide-processing automation <span class="when">Feb to Sep 2026</span></h4>
-            <p>
-              Orders come in from a website, the robot's GUI or the API, and every glass slide is tracked by its QR
-              label until it ends up in an output magazine. I designed the REST backend (FastAPI, SQLAlchemy,
-              PostgreSQL, migrations with Alembic). The core of it is a state machine that refuses any transition the
-              robot workflow doesn't allow, plus a priority queue, error-event logging and role-based access for
-              operators.
-            </p>
-
-            <figure class="fig" id="fig-slides">
-              <div class="fig-steps">
-                <button data-act="run">▶ process a slide</button>
-                <button data-act="illegal">try an illegal jump</button>
-                <button data-act="error">inject an error</button>
-                <button data-act="reset" class="ghost">reset</button>
-              </div>
-              <svg class="sketch" viewBox="0 0 820 360" role="img" aria-label="State machine of a slide in the processing pipeline"></svg>
-              <figcaption class="fig-cap"><span class="fig-n">Fig. 2.</span> <span class="cap-text">The life of one slide. Every arrow is a transition the API accepts; anything else gets a 409.</span></figcaption>
-            </figure>
-          </article>
+          <button class="play" type="button">Play</button>
+          <span class="hand margin-note note-try">click through the steps</span>
         </div>
+        <svg class="sketch" viewBox="0 0 900 470" role="img" aria-label="Sketch of the multi-agent lab automation system"></svg>
+        <figcaption class="fig-cap"><span class="cap-text"></span></figcaption>
+      </figure>
 
-        <h3 class="sub">Before</h3>
-        <ul class="cv-list">
-          <li>
-            <span class="when">Nov 2025 to Apr 2026</span>
-            <div><b>Research Assistant</b>, Computer Vision Center, Barcelona (remote, part-time).
-              <span class="desc">Quantum neural radiance fields (Q-NeRF) for 3D reconstruction and novel view synthesis; papers, proposals and dissertation material in QML.</span></div>
-          </li>
-          <li>
-            <span class="when">Nov 2025 to Jan 2026</span>
-            <div><b>IT Student Assistant</b>, QPurpose, Odense.
-              <span class="desc">3D-CNN models for molecular docking with training and evaluation pipelines; DL and QML benchmarking; outreach and science communication.</span></div>
-          </li>
-          <li>
-            <span class="when">Mar 2024 to Nov 2025</span>
-            <div><b>Research Fellow in Quantum Computing</b> (Maria Capdevila Fellowship), Computer Vision Center, Cerdanyola del Vallès.
-              <span class="desc">Quantum reinforcement learning for constrained optimisation, quantum computer vision for vectorised sketch classification, and a quantum 3D-vision pipeline for novel view synthesis.</span></div>
-          </li>
-          <li>
-            <span class="when">Sep 2023 to Jun 2024</span>
-            <div><b>IT Student Intern</b>, NTT DATA Europe &amp; Latam, Barcelona.
-              <span class="desc">A Spring (Java) microservice for API triggering, support on AI document-processing projects, and a dashboard for an AI bank-document analyser.</span></div>
-          </li>
-        </ul>
-      </section>
-
-      <!-- ============ SERVICE ============ -->
-      <section id="service">
-        <h2>Service</h2>
-        <div class="note-box">
-          <p><b>DDSA Young Academy Panel</b>, from January 2027.<br>
-            I've been appointed to the Young Academy Panel of the <a href="https://ddsa.dk/">Danish Data Science Academy</a>,
-            a group of 15 early-career data scientists studying or working in Denmark who contribute to the Danish data
-            science community through DDSA.</p>
+      <article class="proj">
+        <div class="proj-head"><h3>Backend for slide-processing automation</h3><span class="date">Feb to Sep 2026</span></div>
+        <div class="prose">
+          <p>
+            Orders come in from a website, the robot's GUI or the API, and every glass slide is tracked by its QR label
+            until it lands in an output magazine. I designed the REST backend (FastAPI, SQLAlchemy, PostgreSQL, Alembic
+            migrations). At its core is a state machine that refuses any transition the robot workflow doesn't allow,
+            plus a priority queue, error-event logging and role-based access for operators.
+          </p>
         </div>
-      </section>
+      </article>
 
-      <!-- ============ PUBLICATIONS ============ -->
-      <section id="publications">
-        <h2>Publications</h2>
-        <div class="pub">
-          <svg class="thumb" data-thumb="nerf" viewBox="0 0 160 110" aria-hidden="true"></svg>
-          <div>
-            <p class="pub-title">Quantum Implicit Neural Representations for 3D Scene Reconstruction and Novel View Synthesis</p>
-            <p class="pub-auth"><u>Yeray Cordero</u>, Paula García-Molina, Fernando Vilariño</p>
-            <p class="pub-venue">arXiv:2512.12683, 2025 · poster at QUANTUMatter2026</p>
-            <p class="pub-links">[<a href="https://arxiv.org/abs/2512.12683">arXiv</a>] [<a href="https://arxiv.org/pdf/2512.12683">pdf</a>] [<a href="https://github.com/yeray142/quantum-nerf">code</a>]</p>
-            <p class="pub-abs">Q-NeRF, a hybrid quantum-classical radiance field. Quantum encodings help with the spectral bias of implicit
-              networks; the hybrid models stay competitive with few resources and the quantum modules help most with fine, view-dependent detail.</p>
+      <figure class="fig wide" id="fig-slides">
+        <div class="fig-bar">
+          <div class="seg">
+            <button data-act="run">Process a slide</button>
+            <button data-act="illegal">Illegal jump</button>
+            <button data-act="error">Inject an error</button>
           </div>
+          <button data-act="reset" class="play">Reset</button>
+          <span class="hand margin-note note-break">go on, try to break it</span>
         </div>
-        <div class="pub">
-          <svg class="thumb" data-thumb="sketch" viewBox="0 0 160 110" aria-hidden="true"></svg>
-          <div>
-            <p class="pub-title">Hybrid Classical-Quantum Architecture for Vectorised Image Classification of Hand-Written Sketches</p>
-            <p class="pub-auth"><u>Yeray Cordero</u>, S. Biswas, Fernando Vilariño, M. Bilkis</p>
-            <p class="pub-venue">arXiv:2407.06416, 2024</p>
-            <p class="pub-links">[<a href="https://arxiv.org/abs/2407.06416">arXiv</a>] [<a href="https://arxiv.org/pdf/2407.06416">pdf</a>] [<a href="https://github.com/yeray142/QDraw">code</a>]</p>
-            <p class="pub-abs">Sketches as vectors (strokes) instead of pixel grids, as a test bed for QML, with encouraging results for small
-              hybrid classical-quantum models on sketch recognition.</p>
-          </div>
+        <svg class="sketch" viewBox="0 0 820 360" role="img" aria-label="State machine of a slide in the processing pipeline"></svg>
+        <figcaption class="fig-cap"><span class="cap-text"></span></figcaption>
+      </figure>
+
+      <h3 class="minor">Before that</h3>
+      <ul class="rows tall">
+        <li><span class="what"><b>Computer Vision Center</b> <span class="muted">Research Assistant</span><small>Q-NeRF for 3D reconstruction and novel view synthesis; papers, proposals and dissertation material. Remote, part-time.</small></span><span class="date">2025 to 2026</span></li>
+        <li><span class="what"><b>QPurpose</b> <span class="muted">IT Student Assistant</span><small>3D-CNNs for molecular docking with training and evaluation pipelines; DL and QML benchmarking; outreach.</small></span><span class="date">2025 to 2026</span></li>
+        <li><span class="what"><b>Computer Vision Center</b> <span class="muted">Research Fellow (Maria Capdevila Fellowship)</span><small>Quantum RL for constrained optimisation, quantum sketch classification, a quantum 3D-vision pipeline.</small></span><span class="date">2024 to 2025</span></li>
+        <li><span class="what"><b>NTT DATA</b> <span class="muted">IT Student Intern</span><small>A Spring (Java) microservice, AI document-processing support, and a dashboard for an AI bank-document analyser.</small></span><span class="date">2023 to 2024</span></li>
+      </ul>
+    </section>
+
+    <!-- ================= SERVICE ================= -->
+    <section class="block" id="service">
+      <h2>Service</h2>
+      <div class="trust">
+        <p><b>DDSA Young Academy Panel</b> <span class="date">from Jan 2027</span></p>
+        <p class="muted">Appointed to the Young Academy Panel of the <a href="https://ddsa.dk/yap/">Danish Data Science Academy</a>:
+          15 early-career data scientists studying or working in Denmark who contribute to the Danish data science community through DDSA.</p>
+      </div>
+    </section>
+
+    <!-- ================= RESEARCH ================= -->
+    <section class="block" id="research">
+      <h2>Research</h2>
+      <div class="pub">
+        <svg class="thumb" data-thumb="nerf" viewBox="0 0 160 110" aria-hidden="true"></svg>
+        <div>
+          <a class="pub-title" href="https://arxiv.org/abs/2512.12683">Quantum Implicit Neural Representations for 3D Scene Reconstruction and Novel View Synthesis</a>
+          <p class="muted small"><u>Y. Cordero</u>, P. García-Molina, F. Vilariño · arXiv 2025 · poster at QUANTUMatter2026</p>
+          <p class="small">Q-NeRF: quantum encodings against the spectral bias of implicit networks, competitive with few resources and strongest on fine, view-dependent detail.</p>
+          <p class="links small"><a href="https://arxiv.org/pdf/2512.12683">PDF</a><a href="https://github.com/yeray142/quantum-nerf">Code</a></p>
         </div>
-        <h3 class="sub">Theses</h3>
-        <ul class="plain">
-          <li><b>Quantum Implicit Neural Representations for 3D Scene Reconstruction</b>, MSc Computer Vision, UAB, 2025. Honours. Advised by F. Vilariño and P. García-Molina. [<a href="https://github.com/yeray142/quantum-nerf">code</a>]</li>
-          <li><b>Quantum Graph Neural Networks for the Travelling Salesperson Problem</b>, BSc Computer Engineering, UAB, 2024. Matrícula d'Honor. Advised by F. Vilariño. [<a href="https://github.com/yeray142/QML-QGNN">code</a>] [<a href="https://qml.cvc.uab.es/wp-content/uploads/2024/08/TFG_YERAY.pdf">report</a>]</li>
-        </ul>
-      </section>
+      </div>
+      <div class="pub">
+        <svg class="thumb" data-thumb="sketch" viewBox="0 0 160 110" aria-hidden="true"></svg>
+        <div>
+          <a class="pub-title" href="https://arxiv.org/abs/2407.06416">Hybrid Classical-Quantum Architecture for Vectorised Image Classification of Hand-Written Sketches</a>
+          <p class="muted small"><u>Y. Cordero</u>, S. Biswas, F. Vilariño, M. Bilkis · arXiv 2024</p>
+          <p class="small">Sketches as strokes instead of pixel grids, as a test bed for QML, with encouraging results for small hybrid models.</p>
+          <p class="links small"><a href="https://arxiv.org/pdf/2407.06416">PDF</a><a href="https://github.com/yeray142/QDraw">Code</a></p>
+        </div>
+      </div>
+      <h3 class="minor">Theses</h3>
+      <ul class="rows tall">
+        <li><span class="what">Quantum Implicit Neural Representations for 3D Scene Reconstruction<small>MSc Computer Vision, UAB. Honours. With F. Vilariño and P. García-Molina. <a href="https://github.com/yeray142/quantum-nerf">Code</a></small></span><span class="date">2025</span></li>
+        <li><span class="what">Quantum Graph Neural Networks for the Travelling Salesperson Problem<small>BSc Computer Engineering, UAB. Matrícula d'Honor. With F. Vilariño. <a href="https://github.com/yeray142/QML-QGNN">Code</a> · <a href="https://qml.cvc.uab.es/wp-content/uploads/2024/08/TFG_YERAY.pdf">Report</a></small></span><span class="date">2024</span></li>
+      </ul>
+    </section>
 
-      <!-- ============ PROJECTS ============ -->
-      <section id="projects">
-        <h2>Projects</h2>
-        <ul class="plain projects">
-          <li><a href="https://github.com/yeray142/hanai"><b>Hanai</b></a>: a Python library of quantum-enhanced neural network layers for computer vision (PyTorch + PennyLane).</li>
-          <li><a href="https://github.com/yeray142/quantum-nerf"><b>Quantum NeRF</b></a>: the code behind my MSc thesis and the Q-NeRF preprint.</li>
-          <li><a href="https://github.com/yeray142/mqs-molecule-generation"><b>MQS molecule generation</b></a>: in-company project with Molecular Quantum Solutions ApS and SDU.</li>
-          <li><a href="https://github.com/yeray142/QML-QGNN"><b>QML-QGNN</b></a>: quantum graph neural networks for the TSP, with RL on equivariant quantum circuits (BSc thesis).</li>
-          <li><a href="https://github.com/yeray142/QDraw"><b>QDraw</b></a>: quantum sketch recognition in the spirit of Quick, Draw!, with Qiskit and PyTorch.</li>
-          <li><a href="https://github.com/xavi-burgos99/eymo"><b>EYMO</b></a>: a small robot companion with a cloud voice assistant, a mobile app and edge detection so it doesn't fall off tables.</li>
-        </ul>
-        <p class="recent">Recently pushed on GitHub: <span id="gh-repos">loading…</span></p>
-      </section>
+    <!-- ================= PROJECTS ================= -->
+    <section class="block" id="projects">
+      <h2>Projects</h2>
+      <ul class="rows tall">
+        <li><span class="what"><a href="https://github.com/yeray142/hanai">Hanai</a><small>Quantum-enhanced neural network layers for computer vision. PyTorch + PennyLane.</small></span></li>
+        <li><span class="what"><a href="https://github.com/yeray142/quantum-nerf">Quantum NeRF</a><small>The code behind my MSc thesis and the Q-NeRF preprint.</small></span></li>
+        <li><span class="what"><a href="https://github.com/yeray142/mqs-molecule-generation">MQS molecule generation</a><small>In-company project with Molecular Quantum Solutions ApS and SDU.</small></span></li>
+        <li><span class="what"><a href="https://github.com/yeray142/QML-QGNN">QML-QGNN</a><small>Quantum graph neural networks for the TSP, RL on equivariant quantum circuits.</small></span></li>
+        <li><span class="what"><a href="https://github.com/yeray142/QDraw">QDraw</a><small>Quantum sketch recognition in the spirit of Quick, Draw!</small></span></li>
+        <li><span class="what"><a href="https://github.com/xavi-burgos99/eymo">EYMO</a><small>A small robot companion with a cloud voice assistant and a mobile app.</small></span></li>
+      </ul>
+      <p class="muted small recent">Recently pushed: <span id="gh-repos">loading…</span></p>
+    </section>
 
-      <!-- ============ EDUCATION ============ -->
-      <section id="education">
-        <h2>Education</h2>
-        <ul class="cv-list">
-          <li><span class="when">2025 to 2027</span><div><b>MSc Quantum Computing</b>, University of Southern Denmark, Odense.</div></li>
-          <li><span class="when">2024 to 2025</span><div><b>MSc Computer Vision</b>, Universitat Autònoma de Barcelona (with UPF, UPC, UB, UOC). <span class="desc">8.9/10, 3rd best average grade, thesis with honours.</span></div></li>
-          <li><span class="when">2022 to 2023</span><div><b>Exchange, BE Artificial Intelligence</b>, Chung-Ang University (중앙대학교), Seoul. <span class="desc">8.5/10.</span></div></li>
-          <li><span class="when">2020 to 2024</span><div><b>BSc Computer Engineering</b>, Universitat Autònoma de Barcelona. <span class="desc">8.69/10, thesis Matrícula d'Honor.</span></div></li>
-        </ul>
-      </section>
+    <!-- ================= EDUCATION / HONORS ================= -->
+    <section class="block" id="education">
+      <h2>Education</h2>
+      <ul class="rows tall">
+        <li><span class="what"><b>MSc Quantum Computing</b><small>University of Southern Denmark, Odense</small></span><span class="date">2025 to 2027</span></li>
+        <li><span class="what"><b>MSc Computer Vision</b><small>Universitat Autònoma de Barcelona (with UPF, UPC, UB, UOC). 8.9/10, thesis with honours.</small></span><span class="date">2024 to 2025</span></li>
+        <li><span class="what"><b>Exchange, BE Artificial Intelligence</b><small>Chung-Ang University, Seoul. 8.5/10.</small></span><span class="date">2022 to 2023</span></li>
+        <li><span class="what"><b>BSc Computer Engineering</b><small>Universitat Autònoma de Barcelona. 8.69/10, thesis Matrícula d'Honor.</small></span><span class="date">2020 to 2024</span></li>
+      </ul>
+    </section>
 
-      <!-- ============ HONORS ============ -->
-      <section id="honors">
-        <h2>Honors &amp; awards</h2>
-        <ul class="cv-list">
-          <li><span class="when">2025</span><div>3rd best average grade, MSc in Computer Vision (UAB)</div></li>
-          <li><span class="when">2025</span><div>Honours on the Master's thesis (UAB)</div></li>
-          <li><span class="when">2024</span><div>1st place, The Magic Datathon UAB 2024, Space Optimisation Challenge</div></li>
-          <li><span class="when">2024</span><div>Maria Capdevila Research Fellowship, Computer Vision Center</div></li>
-          <li><span class="when">2024</span><div>Matrícula d'Honor on the Bachelor's thesis (UAB)</div></li>
-        </ul>
-        <p class="small-print">Certificates: Machine Learning with Python (IBM, 2024), Data Engineering with Rust and Rust
-          Fundamentals (Duke, 2024), First Certificate in English (Cambridge, 2021).</p>
-        <p class="small-print">Tools I use a lot: Python, PyTorch, Qiskit, PennyLane, OpenCV, Nerfstudio, FastAPI,
-          PostgreSQL, Isaac Sim, plus C++, Rust and Java when needed.</p>
-      </section>
+    <section class="block" id="honors">
+      <h2>Honors</h2>
+      <ul class="rows">
+        <li><span class="what">3rd best average grade, MSc Computer Vision</span><span class="date">2025</span></li>
+        <li><span class="what">Honours on the Master's thesis</span><span class="date">2025</span></li>
+        <li><span class="what">1st place, The Magic Datathon UAB, Space Optimisation Challenge</span><span class="date">2024</span></li>
+        <li><span class="what">Maria Capdevila Research Fellowship, CVC</span><span class="date">2024</span></li>
+        <li><span class="what">Matrícula d'Honor on the Bachelor's thesis</span><span class="date">2024</span></li>
+      </ul>
+      <p class="muted small tools">Tools I reach for: Python, PyTorch, Qiskit, PennyLane, OpenCV, Nerfstudio, FastAPI, PostgreSQL, Isaac Sim. C++, Rust and Java when needed.</p>
+    </section>
 
-      <footer class="foot">
-        <p>Last updated December 2026. Diagrams sketched with <a href="https://roughjs.com/">Rough.js</a>; text set in Source Serif.</p>
-      </footer>
-    </main>
-  </div>
+    <footer class="foot">
+      <span>Yeray Cordero Carrasco, Odense</span>
+      <span class="muted">Sketches drawn with <a href="https://roughjs.com/">Rough.js</a> · updated Dec 2026</span>
+    </footer>
+  </main>
 
   <script src="vendor/rough.js" defer></script>
   <script src="script.js" defer></script>

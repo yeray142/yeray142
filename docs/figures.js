@@ -9,7 +9,7 @@
   /* ---------- tiny sketch kit ---------- */
   function kit(svg) {
     const rc = rough.svg(svg);
-    const base = { roughness: 1.1, bowing: 1.2, stroke: INK, strokeWidth: 1.4 };
+    const base = { roughness: 0.85, bowing: 1, stroke: INK, strokeWidth: 1.4 };
     const o = (x) => Object.assign({}, base, x);
     const g = (cls, parent = svg) => { const e = document.createElementNS(NS, 'g'); if (cls) e.setAttribute('class', cls); parent.appendChild(e); return e; };
     const put = (parent, node) => { parent.appendChild(node); return node; };
