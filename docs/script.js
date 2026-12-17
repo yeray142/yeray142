@@ -26,7 +26,7 @@
   /* ---------- scroll progress + nav state ---------- */
   const bar = document.querySelector('.progress');
   const nav = document.querySelector('.nav');
-  const links = [...document.querySelectorAll('.nav nav a')];
+  const links = [...document.querySelectorAll('.nav nav a[href^="#"]')];
   const sections = links.map((a) => document.querySelector(a.getAttribute('href')));
   const onScroll = () => {
     const h = document.documentElement.scrollHeight - innerHeight;

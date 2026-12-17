@@ -1,0 +1,252 @@
+\documentclass[a4paper]{article}
+    \usepackage{fullpage}
+    \usepackage{amsmath}
+    \usepackage{amssymb}
+    \usepackage{textcomp}
+    \usepackage[utf8]{inputenc}
+    \usepackage[T1]{fontenc}
+    \textheight=10in
+    \pagestyle{empty}
+    \raggedright
+    \usepackage[left=0.8in,right=0.8in,bottom=0.8in,top=0.8in]{geometry}
+
+\def\bull{\vrule height 0.8ex width .7ex depth -.1ex }
+
+% DEFINITIONS FOR RESUME %%%%%%%%%%%%%%%%%%%%%%%
+
+\newcommand{\area} [2] {
+    \vspace*{-9pt}
+    \begin{verse}
+        \textbf{#1}   #2
+    \end{verse}
+}
+
+\newcommand{\lineunder} {
+    \vspace*{-8pt} \\
+    \hspace*{-18pt} \hrulefill \\
+}
+
+\newcommand{\header} [1] {
+    {\hspace*{-18pt}\vspace*{6pt} \textsc{#1}}
+    \vspace*{-6pt} \lineunder
+}
+
+\newcommand{\employer} [3] {
+    { \textbf{#1} (#2)\\ \underline{\textbf{\emph{#3}}}\\  }
+}
+
+\newcommand{\contact} [3] {
+    \vspace*{-10pt}
+    \begin{center}
+        {\Huge \scshape {#1}}\\
+        #2 \\ #3
+    \end{center}
+    \vspace*{-8pt}
+}
+
+\newenvironment{achievements}{
+    \begin{list}
+        {$\bullet$}{\topsep 0pt \itemsep -2pt}}{\vspace*{4pt}
+    \end{list}
+}
+
+\newcommand{\schoolwithcourses} [4] {
+    \textbf{#1} #2 $\bullet$ #3\\
+    #4 \\
+    \vspace*{5pt}
+}
+
+\newcommand{\school} [4] {
+    \textbf{#1} #2 $\bullet$ #3\\
+    #4 \\
+}
+% END RESUME DEFINITIONS %%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+\vspace*{-40pt}
+
+\vspace*{-10pt}
+\begin{center}
+	{\Huge \scshape {Yeray Cordero Carrasco}}\\
+	Odense, DK $\cdot$ yeraycorderocarrasco@gmail.com $\cdot$ github.com/yeray142 $\cdot$ yeray142.github.io/yeray142\\
+\end{center}
+
+\header{Summary}
+\vspace{1mm}
+Computer Vision Engineer with a strong foundation in deep learning and artificial intelligence, complemented by a growing focus on quantum machine learning and robotic laboratory automation. Currently building multi-agent LLM systems that turn natural-language lab protocols into robot execution at SDU Robotics. Experienced in research-driven development and motivated by transforming advanced algorithms into impactful real-world intelligent systems.
+\vspace{2mm}
+
+\header{Professional Experience}
+\vspace{1mm}
+\textbf{SDU Robotics, Southern Denmark University} \hfill Odense, Denmark\\
+\textit{IT Student Assistant} \hfill Feb 2026 - Present\\
+\vspace{-1mm}
+\begin{itemize} \itemsep 1pt
+    \item \textbf{Multi-agent LLM system for autonomous lab automation (Sep 2026 - Present):} designed and built a system that turns natural-language lab protocols, including Danish-language input, into robot execution.
+    \item Agent 1, a LoRA fine-tuned Danish foundation model (DFM-Mimir), compiles protocols into a structured, validated action schema; currently being extended to emit behaviour trees with retries and fallbacks.
+    \item Agent 2 maps actions to robot skills through a Model Context Protocol (MCP) server and runs them in NVIDIA Isaac Sim on a digital twin of a Dobot MG400 arm, with pick-and-place, physics-tuned grasping and a web interface for launching runs. Failed steps trigger self-proposed fixes, and off-plan actions require operator approval.
+    \item Deep-learning vision module that detects and localizes labware such as well plates and vials for the real robot.
+    \item \textbf{Laboratory slide-processing automation backend (Feb 2026 - Sep 2026):} RESTful backend using FastAPI, SQLAlchemy and PostgreSQL, with state machine logic for robotic workflow enforcement, QR-based sample tracking, role-based access control, and Alembic migrations for a multi-stage slide handling pipeline.
+\end{itemize}
+\textbf{Computer Vision Center, Universitat Autònoma de Barcelona} \hfill Barcelona, Catalonia (Remote)\\
+\textit{IT Research Assistant} \hfill Nov 2025 - Apr 2026\\
+\vspace{-1mm}
+\begin{itemize} \itemsep 1pt
+    \item Research and development of quantum neural radiance field (Q-NeRF) methods for 3D reconstruction and novel view synthesis.
+    \item Preparation of research papers, proposals, and dissertation materials in Quantum Machine Learning.
+\end{itemize}
+\textbf{QPurpose, Centre for Quantum Mathematics, Southern Denmark University} \hfill Odense, Denmark\\
+\textit{IT Student Assistant} \hfill Nov 2025 - Jan 2026\\
+\vspace{-1mm}
+\begin{itemize} \itemsep 1pt
+    \item Implemented 3D-CNN models for molecular docking and built training and evaluation pipelines.
+    \item Performed research and benchmarking in Deep Learning and Quantum Machine Learning.
+    \item Contributed to departmental outreach and scientific communication activities.
+\end{itemize}
+\textbf{Computer Vision Center, Universitat Autònoma de Barcelona} \hfill Barcelona, Catalonia\\
+\textit{Research Fellowship Intern (Maria Capdevila Research Fellowship)} \hfill Mar 2024 - Nov 2025\\
+\vspace{-1mm}
+\begin{itemize} \itemsep 1pt
+    \item Exploration of quantum reinforcement learning solutions for well-known classical constraint optimization problems.
+    \item Sketch processing analysis using quantum computer vision for hand-written vectorized image classification.
+    \item Development and design of a quantum 3D vision pipeline for novel view synthesis and 3D reconstruction.
+\end{itemize}
+\textbf{NTT Data Spain} \hfill Barcelona, Catalonia\\
+\textit{Software Developer Intern} \hfill Sep 2023 - Jun 2024\\
+\vspace{-1mm}
+\begin{itemize} \itemsep 1pt
+    \item Development and maintenance of an API triggering microservice using Spring in Java.
+    \item Support to the engineering team in AI document processing projects and tasks.
+    \item Design and development of a visualization dashboard for a bank document AI analyzer.
+\end{itemize}
+
+\header{Education}
+\vspace{1mm}
+\textbf{Southern Denmark University} \hfill Odense, Denmark\\
+MSc Quantum Computing \hfill Aug 2025 - Jul 2027 (expected)\\
+\vspace{2mm}
+\textbf{Universitat Autònoma de Barcelona} \hfill Barcelona, Catalonia\\
+MEng Computer Vision (Grade: 8.9/10, thesis with honors) \hfill Sep 2024 - Sep 2025\\
+\vspace{2mm}
+\textbf{Chung-Ang University} \hfill Seoul, South Korea\\
+Exchange Programme, BE Artificial Intelligence (Grade: 8.5/10) \hfill Sep 2022 - Jul 2023\\
+\vspace{2mm}
+\textbf{Universitat Autònoma de Barcelona} \hfill Barcelona, Catalonia\\
+BEng Computer Engineering (Grade: 8.69/10, thesis with honors) \hfill Sep 2020 - Jun 2024\\
+\vspace{2mm}
+
+\header{Community \& Service}
+\vspace{1mm}
+\textbf{DDSA, Danish Data Science Academy} \hfill Denmark\\
+Member, Young Academy Panel \hfill From Jan 2027\\
+\vspace{2mm}
+
+\header{Skills}
+\begin{tabular}{ l p{0.6\textwidth} }
+	Programming Languages: & Python, Java, C++, Rust, Bash \\
+	Deep Learning / Machine Learning: & PyTorch, TensorFlow, HuggingFace, Scikit-learn \\
+	LLMs and Agents: & LoRA fine-tuning, multi-agent systems, Model Context Protocol (MCP), behaviour trees \\
+	Computer Vision Libraries: & OpenCV, Detectron2, Nerfstudio, Ultralytics (YOLO) \\
+	Robotics and Simulation: & NVIDIA Isaac Sim, digital twins, Dobot MG400 \\
+	Quantum Computing Platforms: & Qiskit, PennyLane, Cirq \\
+	Backend and Databases: & FastAPI, SQLAlchemy, PostgreSQL, Alembic, Spring \\
+	Development Tools: & JIRA, GitHub, GitLab, WandB, Docker \\
+\end{tabular}
+\vspace{2mm}
+
+\header{Publications}
+
+Y. Cordero, P. García-Molina, and F. Vilariño, \textit{Quantum Implicit Neural Representations for 3D Scene Reconstruction and Novel View Synthesis}, arXiv:2512.12683 [quant-ph], 2025.
+\vspace*{2mm}
+
+Y. Cordero, S. Biswas, F. Vilariño, and M. Bilkis, \textit{Hybrid Classical-Quantum Architecture for Vectorised Image Classification of Hand-Written Sketches}, arXiv:2407.06416 [quant-ph], 2024.
+\vspace*{2mm}
+
+\header{Posters \& Presentations}
+
+Y. Cordero, P. García-Molina, and F. Vilariño, \textit{Quantum Implicit Neural Representations for 3D Scene Reconstruction and Novel View Synthesis}, Poster presentation at QUANTUMatter2026, 6th Quantum Matter International Conference \& Expo, Barcelona, Spain, Apr 2026.
+\vspace*{2mm}
+
+\header{Projects}
+{\textbf{Quantum NeRF}} {\sl Python, PyTorch, PennyLane, Nerfstudio} \hfill https://github.com/yeray142/quantum-nerf\\
+Hybrid quantum-classical neural radiance fields for 3D reconstruction and novel view synthesis (MSc thesis).\\
+\vspace*{2mm}
+
+{\textbf{Hanai}} {\sl Python, PyTorch, PennyLane} \hfill https://github.com/yeray142/hanai\\
+Library of quantum-enhanced neural network layers and architectures for computer vision.\\
+\vspace*{2mm}
+
+{\textbf{Human Action Recognition}} {\sl Python, PyTorch, Torchvision, WandB} \hfill https://github.com/mcv-m6-video/mcv-c6-2025-team1\\
+Human action recognition using the Ball Action Spotting 2025 dataset.\\
+\vspace*{2mm}
+
+{\textbf{Multimodal Recognition}} {\sl Python, PyTorch, Detectron2, Ultralytics (YOLO), HuggingFace} \hfill https://github.com/carmecorbi/mcv-c5-team1\\
+Object detection, segmentation, image captioning, and generative modeling with diffusion models and large language models (LLMs).\\
+\vspace*{2mm}
+
+{\textbf{Road Traffic Monitoring}} {\sl Python, PyTorch, Detectron2, Ultralytics (YOLO), HuggingFace, WandB} \hfill https://github.com/mcv-m6-video/mcv-c6-2025-team1\\
+Road traffic monitoring by analyzing video sequences to detect and track vehicles across frames and multiple cameras.\\
+\vspace*{2mm}
+
+{\textbf{Museum Painting Retrieval}} {\sl Python, OpenCV}\\
+Simple query-by-example image retrieval system to identify paintings from a museum image collection.\\
+\vspace*{2mm}
+
+{\textbf{EYMO Robot Assistant}} {\sl Python, FastAPI, Arduino / Raspberry Pi, Google Cloud Platform, TensorFlow, Flutter} \hfill https://github.com/xavi-burgos99/eymo\\
+Robotic companion blending ML and GenAI, with a Flutter Android app for robot control.\\
+\vspace*{2mm}
+
+
+\header{Awards}
+\textbf{3rd Best Average Grade at Master's in Computer Vision} \hfill Universitat Autònoma de Barcelona\\
+Recognized for the 3rd best average grade at the MEng in Computer Vision. \hfill Sep 2025\\
+\vspace*{2mm}
+\textbf{Honors on Master's Degree Thesis} \hfill Universitat Autònoma de Barcelona\\
+Best grade at the MEng in Computer Vision final degree thesis. \hfill Sep 2025\\
+\vspace*{2mm}
+\textbf{Winners at The Magic Datathon UAB 2024} \hfill Universitat Autònoma de Barcelona\\
+1st position in the UAB Space Optimisation Challenge. \hfill Oct 2024\\
+\vspace*{2mm}
+\textbf{Maria Capdevila Research Fellowship} \hfill Computer Vision Center\\
+Awarded to the most qualified applicant for the research fellowship. \hfill Jun 2024\\
+\vspace*{2mm}
+\textbf{Honors on Bachelor's Degree Thesis} \hfill Universitat Autònoma de Barcelona\\
+Recognized by unanimity of all members of the committee. \hfill Feb 2024\\
+\vspace*{2mm}
+
+\header{Licenses \& Certifications}
+\textbf{IBM} \hfill Dec 2024\\
+Machine Learning with Python \\
+\vspace{2mm}
+
+\textbf{Duke University} \hfill Jul 2024\\
+Data Engineering with Rust \\
+\vspace{2mm}
+
+\textbf{Universitat Autònoma de Barcelona} \hfill Jul 2024\\
+Reliable and Efficient Programming with Rust \\
+\vspace{2mm}
+
+\textbf{Duke University} \hfill May 2024\\
+Rust Fundamentals \\
+\vspace{2mm}
+
+\textbf{Cambridge Assessment English} \hfill Dec 2021\\
+First Certificate in English (FCE) \\
+\vspace{2mm}
+
+
+\header{Languages}
+\textbf{Catalan} (Native) $\cdot$
+\textbf{Spanish} (Native) $\cdot$
+\textbf{English} (Fluent, C1) $\cdot$
+\textbf{Korean} (Basic) $\cdot$
+\textbf{Danish} (Basic, A1)
+\vspace{2mm}
+
+\header{References}
+\vspace{1mm}
+Available upon request.
+\vspace{2mm}
+
+\end{document}

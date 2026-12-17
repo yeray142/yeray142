@@ -449,3 +449,11 @@ h2 { font-size: clamp(1.6rem, 3.6vw, 2.1rem); font-weight: 650; }
   .trust { grid-template-columns: 1fr; padding: 22px; }
   .trust-badge { width: 90px; height: 90px; font-size: 1rem; }
 }
+
+/* CV link in nav */
+.nav nav a.nav-cv {
+  color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  padding: 1px 10px; border-radius: 6px;
+}
+.nav nav a.nav-cv::after { display: none; }
+.nav nav a.nav-cv:hover { background: color-mix(in srgb, var(--accent) 12%, transparent); }
