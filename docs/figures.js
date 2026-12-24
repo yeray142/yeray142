@@ -9,20 +9,27 @@
   /* ---------- tiny sketch kit ---------- */
   function kit(svg) {
     const rc = rough.svg(svg);
-    const base = { roughness: 0.85, bowing: 1, stroke: INK, strokeWidth: 1.4 };
+    const base = { roughness: 0.32, bowing: 0.4, disableMultiStroke: true, stroke: INK, strokeWidth: 1.4 };
     const o = (x) => Object.assign({}, base, x);
     const g = (cls, parent = svg) => { const e = document.createElementNS(NS, 'g'); if (cls) e.setAttribute('class', cls); parent.appendChild(e); return e; };
     const put = (parent, node) => { parent.appendChild(node); return node; };
     const k = {
       svg, rc, g,
-      rect: (p, x, y, w, h, opt) => put(p, rc.rectangle(x, y, w, h, o(opt))),
+      rect(p, x, y, w, h, opt = {}) {
+        const node = document.createElementNS(NS, 'rect');
+        const attrs = { x, y, width: w, height: h, rx: Math.min(12, h / 5, w / 5),
+          fill: opt.fill || 'none', stroke: opt.stroke || INK, 'stroke-width': opt.strokeWidth || 1.4 };
+        if (opt.strokeLineDash) attrs['stroke-dasharray'] = opt.strokeLineDash.join(' ');
+        for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
+        return put(p, node);
+      },
       circle: (p, x, y, d, opt) => put(p, rc.circle(x, y, d, o(opt))),
       ellipse: (p, x, y, w, h, opt) => put(p, rc.ellipse(x, y, w, h, o(opt))),
       line: (p, x1, y1, x2, y2, opt) => put(p, rc.line(x1, y1, x2, y2, o(opt))),
       path: (p, d, opt) => put(p, rc.path(d, o(opt))),
       text(p, x, y, str, { size = 18, anchor = 'start', color = INK, weight = 400, rot = 0, family } = {}) {
         const t = document.createElementNS(NS, 'text');
-        t.setAttribute('x', x); t.setAttribute('y', y); t.setAttribute('font-size', size);
+        t.setAttribute('x', x); t.setAttribute('y', y); t.setAttribute('font-size', family ? size : size * 0.85);
         t.setAttribute('text-anchor', anchor); t.setAttribute('fill', color); t.setAttribute('font-weight', weight);
         if (family) t.setAttribute('font-family', family);
         if (rot) t.setAttribute('transform', `rotate(${rot} ${x} ${y})`);
@@ -72,7 +79,7 @@
 
     /* Agent 1 */
     e = P('agent1');
-    k.rect(e, 238, 26, 160, 92, { fill: '#f9e08a', fillStyle: 'hachure', hachureGap: 7, fillWeight: 1 });
+    k.rect(e, 238, 26, 160, 92, { fill: '#ffe2cd', stroke: '#c95b24' });
     k.text(e, 318, 56, 'Agent 1', { size: 24, anchor: 'middle', weight: 600 });
     k.text(e, 318, 80, 'DFM-Mimir + LoRA', { size: 17, anchor: 'middle' });
     k.text(e, 318, 101, 'Danish foundation model', { size: 15, anchor: 'middle', color: '#6b665c' });
@@ -102,7 +109,7 @@
 
     /* Agent 2 */
     e = P('agent2');
-    k.rect(e, 440, 26, 160, 92, { fill: '#bfe0c9', fillStyle: 'hachure', hachureGap: 7, fillWeight: 1 });
+    k.rect(e, 440, 26, 160, 92, { fill: '#d3eee3', stroke: '#30846a' });
     k.text(e, 520, 56, 'Agent 2', { size: 24, anchor: 'middle', weight: 600 });
     k.text(e, 520, 80, 'robot skills via MCP', { size: 17, anchor: 'middle' });
     k.text(e, 520, 101, 'move_to · grasp · release', { size: 15, anchor: 'middle', color: '#6b665c' });
@@ -244,7 +251,13 @@
     let token = { stop: false };
     async function go(i) {
       token.stop = true; token = { stop: false }; const my = token;
-      buttons.forEach((b, j) => b.classList.toggle('on', j === i));
+      buttons.forEach((b, j) => {
+        b.classList.toggle('on', j === i);
+        b.setAttribute('aria-pressed', j === i);
+      });
+      const canvas = svg.parentElement;
+      const focus = [0, .35, .55, 1, .6][i];
+      canvas.scrollLeft = (canvas.scrollWidth - canvas.clientWidth) * focus;
       resetArm();
       const s = STEPS[i]; light(s.lit); cap.textContent = s.cap;
       if (s.run) await s.run(my);
@@ -294,12 +307,12 @@
       k.circle(states, s.x, s.y, 72, { fill: i === ST.length - 1 ? '#e2f1df' : '#fff', fillStyle: 'solid' });
       if (i === ST.length - 1) k.circle(states, s.x, s.y, 60);
       if (s.l2) { k.text(states, s.x, s.y - 2, s.l1, { size: 17, anchor: 'middle' }); k.text(states, s.x, s.y + 16, s.l2, { size: 17, anchor: 'middle' }); }
-      else k.text(states, s.x, s.y + 6, s.l1, { size: s.l1.length > 8 ? 16 : 18, anchor: 'middle' });
+      else k.text(states, s.x, s.y + 6, s.l1, { size: s.l1.length > 8 ? 14 : 16, anchor: 'middle' });
       if (i < ST.length - 1) k.arrow(states, s.x + 37, s.y, ST[i + 1].x - 38, s.y);
     });
     ERR.forEach((s) => {
       k.circle(states, s.x, s.y, 76, { fill: '#fbe3dc', fillStyle: 'hachure', hachureGap: 6 });
-      k.text(states, s.x, s.y + 6, s.name, { size: 17, anchor: 'middle', color: RED, weight: 600 });
+      k.text(states, s.x, s.y + 6, s.name, { size: 13, anchor: 'middle', color: RED, weight: 600 });
     });
     k.path(states, 'M466 132 L466 176 L700 176', { strokeLineDash: [6, 5], stroke: RED });
     [566, 666].forEach((x) => k.line(states, x, 132, x, 176, { strokeLineDash: [6, 5], stroke: RED }));
@@ -329,6 +342,8 @@
     }
     const ease = (t) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
     function glide(x, y, ms = 650, bad) {
+      const canvas = svg.parentElement;
+      canvas.scrollLeft = x * svg.clientWidth / 820 - canvas.clientWidth / 2;
       const x0 = pos.x, y0 = pos.y, t0 = performance.now(); ms = reduced ? 1 : ms;
       return new Promise((done) => {
         const f = (now) => {
