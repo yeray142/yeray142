@@ -23,7 +23,7 @@
       <a href="#work">Work</a>
       <a href="#research">Research</a>
       <a href="#projects">Projects</a>
-      <a href="cv/">CV</a>
+      <a href="cv/">CV<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
     </nav>
   </header>
 
@@ -31,16 +31,24 @@
     <!-- ================= INTRO ================= -->
     <section class="intro">
       <div class="intro-text">
-        <h1><span class="name-u">Yeray Cordero Carrasco</span></h1>
-        <p class="tagline">Computer vision engineer and quantum ML researcher, building LLM agents for lab robots in Odense, Denmark.</p>
+        <div class="location"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Odense, Denmark</div>
+        <h1>Yeray Cordero<br><span class="name-u">Carrasco</span></h1>
+        <p class="tagline">Computer vision engineer and quantum ML researcher, building LLM agents for lab robots.</p>
       </div>
       <figure class="polaroid">
-        <img src="https://github.com/yeray142.png?size=400" alt="Photo of Yeray" width="150" height="150">
+        <img onerror="this.hidden=true" src="https://github.com/yeray142.png?size=400" alt="Photo of Yeray" width="150" height="150">
         <span class="hand note-hej">hej!</span>
       </figure>
+      <p class="contact">
+        <a href="mailto:yeray142@pm.me">Email<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+        <a href="https://github.com/yeray142">GitHub<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+        <a href="https://www.linkedin.com/in/yeray142/">LinkedIn<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+        <a href="cv/cv.pdf" download="Yeray_Cordero_Carrasco_CV.pdf">CV PDF<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v9m-4-4 4 4 4-4M2 14h12"/></svg></a>
+      </p>
     </section>
 
     <section class="about prose">
+      <h2>About me</h2>
       <p>
         I'm a computer engineer working somewhere between <b>deep computer vision</b>, <b>quantum machine learning</b>
         and <b>robotics</b>. I did my MSc in Computer Vision in Barcelona (Universitat Autònoma de Barcelona, thesis with
@@ -56,13 +64,6 @@
         For two years before that I was part of the Quantum Machine Learning group at the
         <a href="https://qml.cvc.uab.es/">Computer Vision Center</a>, where I worked on Q-NeRF, a quantum neural radiance
         field for 3D reconstruction.
-      </p>
-      <p class="contact">
-        <a href="mailto:yeray142@pm.me">Email</a>
-        <a href="https://github.com/yeray142">GitHub</a>
-        <a href="https://www.linkedin.com/in/yeray142/">LinkedIn</a>
-        <a href="cv/">CV</a>
-        <a href="cv/cv.pdf" download="Yeray_Cordero_Carrasco_CV.pdf">CV as PDF</a>
       </p>
     </section>
 
@@ -105,7 +106,7 @@
 
       <figure class="fig wide" id="fig-agents">
         <div class="fig-bar">
-          <div class="seg" role="tablist" aria-label="Steps of the pipeline">
+          <div class="seg" role="group" aria-label="Steps of the pipeline">
             <button data-step="0">Ask</button>
             <button data-step="1">Compile</button>
             <button data-step="2">Plan</button>
@@ -115,8 +116,8 @@
           <button class="play" type="button">Play</button>
           <span class="hand margin-note note-try">click through the steps</span>
         </div>
-        <svg class="sketch" viewBox="0 0 900 470" role="img" aria-label="Sketch of the multi-agent lab automation system"></svg>
-        <figcaption class="fig-cap"><span class="cap-text"></span></figcaption>
+        <div class="canvas" tabindex="0"><svg class="sketch" viewBox="0 0 900 470" role="img" aria-label="Sketch of the multi-agent lab automation system"></svg></div>
+        <figcaption aria-live="polite" class="fig-cap"><span class="cap-text"></span></figcaption>
       </figure>
 
       <article class="proj">
@@ -141,8 +142,8 @@
           <button data-act="reset" class="play">Reset</button>
           <span class="hand margin-note note-break">go on, try to break it</span>
         </div>
-        <svg class="sketch" viewBox="0 0 820 360" role="img" aria-label="State machine of a slide in the processing pipeline"></svg>
-        <figcaption class="fig-cap"><span class="cap-text"></span></figcaption>
+        <div class="canvas" tabindex="0"><svg class="sketch" viewBox="0 0 820 360" role="img" aria-label="State machine of a slide in the processing pipeline"></svg></div>
+        <figcaption aria-live="polite" class="fig-cap"><span class="cap-text"></span></figcaption>
       </figure>
 
       <h3 class="minor">Before that</h3>

@@ -36,7 +36,8 @@ a { color: inherit; }
   border: 1px solid #dcd8ce; background: #fff; color: #222; font: 500 .85rem var(--ui);
   text-decoration: none; cursor: pointer; transition: transform .2s, background .2s, border-color .2s, color .2s;
 }
-.btn svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.btn svg, .link-icon { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.link-icon { vertical-align: middle; }
 .btn:hover { transform: translateY(-1px); border-color: #999; }
 .btn.primary { background: #23211d; color: #fbfaf6; border-color: #23211d; }
 .btn.primary:hover { background: var(--accent); border-color: var(--accent); }
