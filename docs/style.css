@@ -39,6 +39,8 @@ b { font-weight: 600; }
 .wordmark span { color: var(--accent); }
 .bar nav { display: flex; gap: 30px; align-items: center; font-size: 15px; }
 .bar nav a { text-decoration: none; color: var(--text); }
+.bar nav a:last-child, .contact a { display: inline-flex; align-items: center; gap: 4px; }
+.link-icon { width: max(12px, .9em); height: max(12px, .9em); fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .bar nav a:last-child { padding: 5px 14px; border: 1px solid var(--line); border-radius: 30px; }
 .bar nav a:hover { color: var(--accent); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
@@ -63,8 +65,8 @@ h1 { font-size: clamp(44px, 8vw, 72px); line-height: 1; font-weight: 600; letter
 .about { font-size: 16.5px; }
 .contact { display: flex; gap: 20px; grid-column: 1 / -1; margin: 0; font-size: 15px; font-weight: 500; }
 .contact a { text-decoration: none; }
-.contact a::after { content: " ↗︎"; color: var(--accent); }
-.contact a:last-child::after { content: " ↓"; }
+.contact .link-icon { color: var(--accent); }
+
 /* sections */
 .block { margin-top: 64px; scroll-margin-top: 20px; }
 h2 { display: flex; align-items: center; gap: 16px; font-size: 25px; font-weight: 600; margin: 0 0 20px; letter-spacing: -.04em; }
@@ -108,19 +110,23 @@ h3.minor { font-size: 14px; font-weight: 500; color: var(--muted); margin: 44px 
 .fig { background: var(--card); border: 1px solid var(--line); box-shadow: 0 10px 32px #3222070a; border-radius: 20px; padding: 18px; color: #1b1b19; }
 .fig-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; position: relative; margin-bottom: 16px; }
 .seg { display: inline-flex; background: #efede6; border-radius: 9px; padding: 3px; gap: 2px; flex-wrap: wrap; }
-.seg button, .play { font: 500 13.5px/1 var(--sans); border: 0; background: none; color: #6a685f; padding: 11px 14px; border-radius: 7px; cursor: pointer; transition: background .15s, color .15s; }
+.seg button, .play { font: 500 13.5px/1 var(--sans); border: 0; background: none; color: #6a685f; padding: 8px 12px; border-radius: 7px; cursor: pointer; transition: background .15s, color .15s; }
 .seg button:hover { color: #1b1b19; }
 .seg button.on { background: #fff; color: #1b1b19; box-shadow: 0 1px 2px rgba(0,0,0,.1); }
 .play { background: #1b1b19; color: #fff; }
-.play:hover { background: #b83c10; }
-#fig-agents .play::before { content: "▶︎  "; font-size: 11px; }
+.play:hover { background: var(--accent); }
 .margin-note { font-size: 22px; transform: rotate(-4deg); margin-left: 6px; display: inline-flex; align-items: center; gap: 2px; white-space: nowrap; }
 .margin-note svg { width: 46px; height: 26px; overflow: visible; }
 .canvas { overflow-x: auto; background: radial-gradient(#dfded8 .8px, transparent 1px) 0 0 / 16px 16px #f8f8f5; border: 1px solid #eae8e0; border-radius: 12px; }
-.sketch { min-width: 720px; padding: 10px; width: 100%; height: auto; display: block; font-family: var(--sans); }
+.sketch { min-width: 720px; padding: 10px; width: 100%; height: auto; display: block; font-family: var(--hand); }
 .sketch .muted-g { opacity: .2; transition: opacity .4s; }
 .sketch .lit { opacity: 1; transition: opacity .4s; }
 .fig-cap { font-size: 14.5px; color: #6a685f; margin-top: 14px; padding-left: 12px; border-left: 3px solid #e66430; }
+
+/* Keep each handwritten arrow on the same row as its button. */
+@media (max-width: 720px) {
+  .margin-note { display: none; }
+}
 
 /* small screens */
 @media (max-width: 640px) {
@@ -135,10 +141,20 @@ h3.minor { font-size: 14px; font-weight: 500; color: var(--muted); margin: 44px 
   .polaroid img:not([hidden]) { inset: 5px; width: calc(100% - 10px); height: calc(100% - 30px); }
   .note-hej { font-size: 18px; line-height: 25px; }
   .contact { flex-wrap: wrap; gap: 12px; font-size: 14px; }
-  .seg button { padding: 11px 7px; font-size: 13px; }
+  .fig-bar { gap: 6px; }
+  .seg button { padding: 8px 5px; font-size: 13px; }
   .pub { grid-template-columns: 1fr; gap: 10px; }
   .rows li, .job-line, .proj-head, .trust p:first-of-type { flex-direction: column; gap: 0; }
-  .margin-note { display: none; }
   .fig { padding: 10px 8px; border-radius: 10px; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .polaroid { transition: none; } }
+@media (max-width: 399px) {
+  .seg button { padding-inline: 4px; font-size: 12.5px; }
+}
+@media (max-width: 359px) {
+  .bar nav { gap: 8px; font-size: 13px; }
+  .contact { gap: 7px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .polaroid, .sketch .muted-g, .sketch .lit { transition: none; }
+}

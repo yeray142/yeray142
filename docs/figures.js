@@ -4,7 +4,8 @@
   const NS = 'http://www.w3.org/2000/svg';
   const INK = '#2b2a27', RED = '#c2412d', BLUE = '#2d5fa8', GREEN = '#3c7a3a';
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const sleep = (ms) => new Promise((r) => setTimeout(r, reduced ? Math.min(ms, 60) : ms));
+  const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+  const animationDelay = (ms) => wait(reduced ? Math.min(ms, 60) : ms);
 
   /* ---------- tiny sketch kit ---------- */
   function kit(svg) {
@@ -29,7 +30,7 @@
       path: (p, d, opt) => put(p, rc.path(d, o(opt))),
       text(p, x, y, str, { size = 18, anchor = 'start', color = INK, weight = 400, rot = 0, family } = {}) {
         const t = document.createElementNS(NS, 'text');
-        t.setAttribute('x', x); t.setAttribute('y', y); t.setAttribute('font-size', family ? size : size * 0.85);
+        t.setAttribute('x', x); t.setAttribute('y', y); t.setAttribute('font-size', size);
         t.setAttribute('text-anchor', anchor); t.setAttribute('fill', color); t.setAttribute('font-weight', weight);
         if (family) t.setAttribute('font-family', family);
         if (rot) t.setAttribute('transform', `rotate(${rot} ${x} ${y})`);
@@ -197,33 +198,49 @@
       k.rect(armLayer, 732, 262, 8, 26, { seed: 4, roughness: 0.6, fill: '#a8d4b9', fillStyle: 'solid' });
     }
     const ease = (t) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
+    // A new step cancels the previous motion, including a grip that's mid-animation.
+    let motion = new AbortController();
     async function moveTo(x, y, ms = 700) {
+      const { signal } = motion;
       const [x0, y0] = arm.tip; const t0 = performance.now(); ms = reduced ? 1 : ms;
       await new Promise((done) => {
         const step = (now) => {
+          if (signal.aborted) return done();
           const t = Math.min(1, (now - t0) / ms), e2 = ease(t);
           arm.tip = [x0 + (x - x0) * e2, y0 + (y - y0) * e2]; drawArm();
           if (t < 1) requestAnimationFrame(step); else done();
         };
         requestAnimationFrame(step);
       });
+      signal.throwIfAborted();
     }
-    const setGrip = async (v) => { arm.grip = v; drawArm(); await sleep(250); };
+    async function setGrip(v) {
+      const { signal } = motion;
+      arm.grip = v; drawArm(); await animationDelay(250);
+      signal.throwIfAborted();
+    }
     function resetArm() { arm.tip = [690, 196]; arm.grip = 0; arm.vial = { x: 712, y: 288, held: false }; slipMark.style.opacity = 0; drawArm(); }
 
-    async function pickAndPlace(token) {
-      await moveTo(712, 222); if (token.stop) return;
+    async function pickAndPlace() {
+      await moveTo(712, 222);
       await moveTo(712, 266, 500); await setGrip(1); arm.vial.held = true;
-      await moveTo(712, 214, 500); if (token.stop) return;
+      await moveTo(712, 214, 500);
       await moveTo(777, 214, 900);
       await moveTo(777, 260, 500); arm.vial.held = false; arm.vial = { x: 777, y: 290 }; await setGrip(0);
       await moveTo(777, 206, 450); await moveTo(690, 196, 700);
     }
-    async function failThenRecover(token) {
+    function focusCanvas(fraction) {
+      const canvas = svg.parentElement;
+      canvas.scrollLeft = (canvas.scrollWidth - canvas.clientWidth) * fraction;
+    }
+    async function failThenRecover(signal) {
       await moveTo(712, 222); await moveTo(712, 262, 500); await setGrip(1);
       await moveTo(712, 226, 400);                       // lifts... vial was never held: it slipped
-      slipMark.style.opacity = 1; await sleep(900); if (token.stop) return;
-      light(['sim', 'agent2', 'recover', 'operator']); await sleep(1600); if (token.stop) return;
+      slipMark.style.opacity = 1; await animationDelay(900); signal.throwIfAborted();
+      light(['sim', 'agent2', 'recover', 'operator']);
+      focusCanvas(.35);
+      await animationDelay(1600); signal.throwIfAborted();
+      focusCanvas(1);
       slipMark.style.opacity = 0; await setGrip(0);
       await moveTo(712, 268, 600); await setGrip(1); arm.vial.held = true;
       await moveTo(712, 214, 500); await moveTo(777, 214, 900);
@@ -248,28 +265,32 @@
       });
     }
     const buttons = [...fig.querySelectorAll('[data-step]')];
-    let token = { stop: false };
     async function go(i) {
-      token.stop = true; token = { stop: false }; const my = token;
+      motion.abort();
+      motion = new AbortController();
+      const { signal } = motion;
       buttons.forEach((b, j) => {
         b.classList.toggle('on', j === i);
         b.setAttribute('aria-pressed', j === i);
       });
-      const canvas = svg.parentElement;
-      const focus = [0, .35, .55, 1, .6][i];
-      canvas.scrollLeft = (canvas.scrollWidth - canvas.clientWidth) * focus;
+      focusCanvas([0, .35, .55, 1, 1][i]);
       resetArm();
       const s = STEPS[i]; light(s.lit); cap.textContent = s.cap;
-      if (s.run) await s.run(my);
-      return my;
+      try {
+        if (s.run) await s.run(signal);
+      } catch (error) {
+        if (error !== signal.reason) throw error;
+      }
+      return signal;
     }
     buttons.forEach((b) => b.addEventListener('click', () => go(+b.dataset.step)));
     fig.querySelector('.play').addEventListener('click', async () => {
       for (let i = 0; i < STEPS.length; i++) {
-        const my = await go(i);
-        if (my.stop) return;
-        await sleep(STEPS[i].run ? 900 : 2600);
-        if (my.stop) return;
+        const signal = await go(i);
+        if (signal.aborted) return;
+        // Leave time to read each caption even when motion is reduced.
+        await wait(STEPS[i].run && !reduced ? 900 : 2600);
+        if (signal.aborted) return;
       }
     });
     light(null); cap.textContent = OVERVIEW; drawArm();
@@ -307,12 +328,12 @@
       k.circle(states, s.x, s.y, 72, { fill: i === ST.length - 1 ? '#e2f1df' : '#fff', fillStyle: 'solid' });
       if (i === ST.length - 1) k.circle(states, s.x, s.y, 60);
       if (s.l2) { k.text(states, s.x, s.y - 2, s.l1, { size: 17, anchor: 'middle' }); k.text(states, s.x, s.y + 16, s.l2, { size: 17, anchor: 'middle' }); }
-      else k.text(states, s.x, s.y + 6, s.l1, { size: s.l1.length > 8 ? 14 : 16, anchor: 'middle' });
+      else k.text(states, s.x, s.y + 6, s.l1, { size: s.l1.length > 8 ? 16 : 18, anchor: 'middle' });
       if (i < ST.length - 1) k.arrow(states, s.x + 37, s.y, ST[i + 1].x - 38, s.y);
     });
     ERR.forEach((s) => {
       k.circle(states, s.x, s.y, 76, { fill: '#fbe3dc', fillStyle: 'hachure', hachureGap: 6 });
-      k.text(states, s.x, s.y + 6, s.name, { size: 13, anchor: 'middle', color: RED, weight: 600 });
+      k.text(states, s.x, s.y + 6, s.name, { size: 15, anchor: 'middle', color: RED, weight: 600 });
     });
     k.path(states, 'M466 132 L466 176 L700 176', { strokeLineDash: [6, 5], stroke: RED });
     [566, 666].forEach((x) => k.line(states, x, 132, x, 176, { strokeLineDash: [6, 5], stroke: RED }));
@@ -362,7 +383,7 @@
     async function run() {
       if (at !== 0) await reset(true);
       for (let i = 1; i < ST.length; i++) {
-        await sleep(250); await to(i);
+        await animationDelay(250); await to(i);
         log(`PATCH /slides/7 {status: "${ST[i].name.replace(' ', '_')}"}  200`, '#b9e0b3');
       }
       cap.textContent = 'Slide 7 made it to the output magazine. Each step was a separate request, and each one was checked against the allowed transitions.';
@@ -370,7 +391,7 @@
     async function illegal() {
       await reset(true); await to(1, 400); await to(2, 400);
       log('PATCH /slides/7 {status: "picked"}  200', '#b9e0b3');
-      await sleep(300);
+      await animationDelay(300);
       const t = ST[5];
       await glide(t.x - 120, t.y - 70, 700);
       xMark.innerHTML = '';
@@ -378,19 +399,20 @@
       k.line(xMark, t.x - 104, t.y - 84, t.x - 140, t.y - 50, { stroke: RED, strokeWidth: 3 });
       log('PATCH /slides/7 {status: "in_output"}  409', '#ffb4a2');
       log('  conflict: picked -> in_output is not allowed', '#ffb4a2');
-      await sleep(700); await glide(...above(ST[2]), 600);
+      await animationDelay(700); await glide(...above(ST[2]), 600);
       cap.textContent = 'Skipping processing is rejected with a 409. The state machine lives in the backend, so no client (website, GUI or script) can push a slide into a state it shouldn’t be in.';
     }
     async function error() {
       await reset(true); for (let i = 1; i <= 3; i++) { await to(i, 380); }
       log('PATCH /slides/7 {status: "processing"}  200', '#b9e0b3');
-      await sleep(300);
+      await animationDelay(300);
       log('POST /error-events {slide: 7, severity: "high"}  201', '#ffd38a');
       await glide(ERR[0].x, ERR[0].y - 52, 800, true);
       log('slide 7 -> quarantined', '#ffd38a');
       cap.textContent = 'When something goes wrong, an error event is logged and the slide is quarantined (or marked lost) instead of silently continuing.';
     }
     async function reset(quiet) {
+      svg.parentElement.scrollLeft = 0;
       xMark.innerHTML = '';
       pos = { x: ST[0].x, y: ST[0].y - 50 }; at = 0; drawToken();
       if (!quiet) { lines.length = 0; logText.innerHTML = ''; log('ready. slide 7 is planned.', '#cfc8b8'); cap.textContent = 'The life of one slide. Every arrow is a transition the API accepts; anything else gets a 409.'; }
